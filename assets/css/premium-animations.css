@@ -1,0 +1,424 @@
+/* ============================================================
+   PREMIUM GSAP ANIMATIONS - CSS STYLES
+   High-end agency website animations styling
+   ============================================================ */
+
+/* ============================================================
+   PREMIUM PRELOADER STYLING
+   ============================================================ */
+
+.loader-percent {
+    position: absolute;
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--c1);
+    font-family: var(--menu-font);
+    letter-spacing: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 100001;
+}
+
+.percent-number {
+    display: inline-block;
+    min-width: 80px;
+    text-align: right;
+}
+
+.percent-symbol {
+    font-size: 36px;
+    opacity: 0.8;
+}
+
+/* Preloader fade out state */
+#loader-overlay {
+    pointer-events: none;
+    will-change: opacity;
+}
+
+/* ============================================================
+   SCROLL ANIMATIONS - BASE STYLES
+   ============================================================ */
+
+/* Fade-up animations preparation */
+section {
+    will-change: contents;
+}
+
+/* Heading animations */
+h2.web-title,
+h3.web-title {
+    will-change: transform, opacity;
+}
+
+/* Paragraph animations */
+p {
+    will-change: transform, opacity;
+}
+
+/* Image animations */
+img {
+    will-change: transform, filter;
+}
+
+/* ============================================================
+   PREMIUM HOVER EFFECTS - BUTTONS
+   ============================================================ */
+
+.hover-btn,
+.hover-btn-2 {
+    position: relative;
+    z-index: 1;
+    will-change: transform, box-shadow;
+    transition: none;
+}
+
+/* Magnetic button effect - ensure proper positioning */
+.header-btn,
+.banner-btn,
+.fotter-btn,
+.package-btn {
+    position: relative;
+}
+
+/* ============================================================
+   CARD ANIMATIONS - HOVER LIFT
+   ============================================================ */
+
+.package-item,
+.discover-main,
+.video-wrapper {
+    position: relative;
+    will-change: transform;
+    transition: none;
+}
+
+/* Smooth shadow for lifted cards */
+.package-item:hover,
+.discover-main:hover,
+.video-wrapper:hover {
+    position: relative;
+    z-index: 10;
+}
+
+/* ============================================================
+   IMAGE HOVER ZOOM
+   ============================================================ */
+
+.discover-main .img,
+.video-wrapper,
+img:not([class*="logo"]):not([class*="icon"]) {
+    position: relative;
+    overflow: hidden;
+    will-change: transform;
+}
+
+img {
+    transition: none;
+}
+
+/* ============================================================
+   PARALLAX ELEMENTS
+   ============================================================ */
+
+.brand-trail {
+    position: fixed;
+    pointer-events: none;
+    opacity: 0.1;
+    z-index: -1;
+    will-change: transform;
+}
+
+/* Floating animation for decorative elements */
+[class*="Ellipse"] {
+    will-change: transform;
+}
+
+/* ============================================================
+   STICKY HEADER
+   ============================================================ */
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    will-change: transform, opacity;
+    transition: none;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Header logo hover */
+.header .site-logo img {
+    will-change: transform;
+}
+
+.header .site-logo:hover img {
+    transform: scale(1.05);
+}
+
+/* ============================================================
+   VIDEO OVERLAY ANIMATIONS
+   ============================================================ */
+
+.video-overlay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: none;
+    will-change: background-color, backdrop-filter;
+}
+
+.video-overlay i {
+    font-size: 64px;
+    color: white;
+    will-change: transform;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
+}
+
+/* ============================================================
+   SWIPER ANIMATIONS
+   ============================================================ */
+
+.swiper-slide {
+    will-change: opacity;
+}
+
+.swiper-slide [class*="item"] {
+    will-change: transform, opacity;
+}
+
+/* Swiper buttons enhancement */
+.swiper-button-prev,
+.swiper-button-next {
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 116, 116, 0.1);
+    border-radius: 50%;
+    transition: all 0.4s ease;
+    color: var(--c1);
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    background: rgba(255, 116, 116, 0.2);
+    transform: scale(1.1);
+}
+
+/* ============================================================
+   COUNTER ANIMATIONS
+   ============================================================ */
+
+.counter-box {
+    will-change: contents;
+}
+
+.counter-box .counter {
+    display: block;
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--c1);
+    font-family: var(--menu-font);
+    will-change: text-content;
+}
+
+/* ============================================================
+   RESPONSIVE ANIMATIONS
+   ============================================================ */
+
+/* Tablet devices */
+@media (max-width: 1024px) {
+    .loader-percent {
+        font-size: 36px;
+    }
+
+    .percent-number {
+        min-width: 60px;
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        width: 40px;
+        height: 40px;
+    }
+
+    h2.web-title {
+        font-size: 56px;
+    }
+
+    h1.web-title {
+        font-size: 80px;
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    .loader-percent {
+        font-size: 28px;
+        gap: 4px;
+    }
+
+    .percent-number {
+        min-width: 50px;
+    }
+
+    .percent-symbol {
+        font-size: 24px;
+    }
+
+    /* Disable some animations on mobile for performance */
+    .brand-trail {
+        display: none;
+    }
+
+    /* Reduce animation durations */
+    .hover-btn,
+    .hover-btn-2 {
+        --animation-duration: 0.25s;
+    }
+
+    h2.web-title {
+        font-size: 40px;
+    }
+
+    h1.web-title {
+        font-size: 60px;
+    }
+
+    .swiper-button-prev,
+    .swiper-button-next {
+        width: 36px;
+        height: 36px;
+        opacity: 0.6;
+    }
+}
+
+/* ============================================================
+   PERFORMANCE OPTIMIZATIONS
+   ============================================================ */
+
+/* GPU acceleration for smooth animations */
+.banner,
+.banner .web-title,
+.banner .banner-head-content,
+section > * {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+}
+
+/* Reduce repaints during scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+body.animations-disabled * {
+    animation: none !important;
+    transition: none !important;
+}
+
+/* ============================================================
+   ACCESSIBILITY - RESPECT PREFERS-REDUCED-MOTION
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* ============================================================
+   DEBUGGING HELPERS (Comment out in production)
+   ============================================================ */
+
+/* Uncomment to visualize ScrollTrigger targets during development */
+/*
+.ScrollTrigger-marker {
+    opacity: 0.3;
+}
+
+.ScrollTrigger-indicator {
+    background: rgba(255, 116, 116, 0.2);
+}
+*/
+
+/* ============================================================
+   ANIMATION UTILITIES
+   ============================================================ */
+
+/* Fade-in animation class */
+.fade-in {
+    opacity: 1;
+    animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Scale-in animation class */
+.scale-in {
+    animation: scaleIn 0.6s ease-out;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0.95);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Slide-up animation class */
+.slide-up {
+    animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ============================================================
+   SMOOTH SCROLL ENHANCEMENTS
+   ============================================================ */
+
+/* Smooth scrolling for internal links */
+a[href^="#"] {
+    scroll-behavior: smooth;
+}
+
+/* Scroll shadow for sticky elements */
+.header.scrolled {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}

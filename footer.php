@@ -139,6 +139,18 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
 
+<!-- Lenis Smooth Scroll -->
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+<!-- Premium Animations CSS -->
+<link rel="stylesheet" href="assets/css/premium-animations.css">
+
+<!-- Premium GSAP Animations -->
+<script src="assets/js/premium-animations.js"></script>
+
+<!-- Lenis Integration with GSAP ScrollTrigger -->
+<script src="assets/js/lenis-integration.js"></script>
+
 <!-- Your custom JS -->
 <script src="assets/js/cursor-loader-animations.js"></script>
 <script src="assets/js/theme.js"></script>

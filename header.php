@@ -15,6 +15,7 @@
         href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css" />
     <link rel="icon" type="image/x-icon" href="assets/images/logo/fav-icon.webp">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/premium-animations.css">
     <link rel="stylesheet" href="assets/css/responcive.css">
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
