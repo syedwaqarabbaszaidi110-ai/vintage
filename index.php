@@ -1,4 +1,5 @@
 <?php include 'header.php'; ?>
+
 <section class="banner">
 
     <div class="trail-images">
@@ -34,7 +35,7 @@
             </div>
         </div>
         <div class="row justify-content-between align-items-end">
-            <div class="col-lg-4">
+            <div class="col-lg-4 col-md-12 col-12">
                 <div class="banner-bottom">
                     <p class="web-color">Vintage Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
                     <div class="banner-btn">
@@ -49,19 +50,19 @@
                     </div>
                 </div>
             </div>
-            <div class="col-lg-3">
+            <div class="col-lg-4 col-md-12 col-12">
                 <div class="counter-main">
                     <div class="counter-box">
                         <span class="counter">08<span class="plus">+</span></span>
-                        <span class="web-title">Years of Experience</span>
+                        <p>Years of Experience</p>
                     </div>
                     <div class="counter-box">
                         <span class="counter">250<span class="plus">+</span></span>
-                        <span class="web-title">Projects Completed</span>
+                        <p>Projects Completed</p>
                     </div>
                     <div class="counter-box">
                         <span class="counter">120<span class="plus">+</span></span>
-                        <span class="web-title">Happy Client</span>
+                        <p>Happy Client</p>
                     </div>
                 </div>
             </div>
@@ -72,7 +73,7 @@
 <section class="discover spacing-80">
     <div class="container">
         <div class="row cust-gap">
-            <div class="col-lg-4">
+            <div class="col-lg-4 col-md-4 col-12">
                 <div class="discover-main">
                     <div class="img">
                         <img src="assets/images/landing/Discover.webp" alt="">
@@ -80,7 +81,7 @@
                     <p>Vintage Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
                 </div>
             </div>
-            <div class="col-lg-8">
+            <div class="col-lg-8 col-md-8 col-12">
                 <div class="discover-main">
                     <div class="head">
                         <div class="">
@@ -110,6 +111,15 @@
         </div>
     </div>
 </section>
+
+<section class="hyper-contaier">
+    <div class="inner-container">
+        <div class="viewport" id="viewport">
+            <div class="world" id="world"></div>
+        </div>
+    </div>
+</section>
+
 
 <section class="video-section">
     <div class="container">
@@ -180,7 +190,7 @@
                     <!-- ===== LOGO (matches reference screenshot) ===== -->
                     <div class="tab-pane fade show active" id="logo" role="tabpanel" aria-labelledby="logo-tab">
                         <div class="swiper pricing-swiper">
-                            <div class="swiper-wrapper spacing-60 pt-0">
+                            <div class="swiper-wrapper">
 
                                 <div class="swiper-slide">
                                     <div class="package-item is-featured">
@@ -263,7 +273,7 @@
                     <!-- ===== WEB DESIGN (your real content) ===== -->
                     <div class="tab-pane fade" id="one" role="tabpanel" aria-labelledby="one-tab">
                         <div class="swiper pricing-swiper">
-                            <div class="swiper-wrapper spacing-60 pt-0">
+                            <div class="swiper-wrapper">
 
                                 <div class="swiper-slide">
                                     <div class="package-item is-featured">
@@ -410,7 +420,7 @@
                     <!-- ===== E-COMMERCE (your real content) ===== -->
                     <div class="tab-pane fade" id="two" role="tabpanel" aria-labelledby="two-tab">
                         <div class="swiper pricing-swiper">
-                            <div class="swiper-wrapper spacing-60 pt-0">
+                            <div class="swiper-wrapper">
 
                                 <div class="swiper-slide">
                                     <div class="package-item is-featured">
@@ -584,7 +594,7 @@
 
                     <div class="tab-pane fade" id="branding" role="tabpanel" aria-labelledby="branding-tab">
                         <div class="swiper pricing-swiper">
-                            <div class="swiper-wrapper spacing-60 pt-0">
+                            <div class="swiper-wrapper">
                                 <div class="swiper-slide">
                                     <div class="package-item is-featured">
                                         <div class="package-header"><span>Basic Branding</span>
@@ -646,7 +656,7 @@
 
                     <div class="tab-pane fade" id="seo" role="tabpanel" aria-labelledby="seo-tab">
                         <div class="swiper pricing-swiper">
-                            <div class="swiper-wrapper spacing-60 pt-0">
+                            <div class="swiper-wrapper">
                                 <div class="swiper-slide">
                                     <div class="package-item is-featured">
                                         <div class="package-header"><span>Starter SEO</span>
@@ -708,7 +718,7 @@
 
                     <div class="tab-pane fade" id="video" role="tabpanel" aria-labelledby="video-tab">
                         <div class="swiper pricing-swiper">
-                            <div class="swiper-wrapper spacing-60 pt-0">
+                            <div class="swiper-wrapper">
                                 <div class="swiper-slide">
                                     <div class="package-item is-featured">
                                         <div class="package-header"><span>Basic Animation</span>
@@ -770,7 +780,7 @@
 
                     <div class="tab-pane fade" id="content" role="tabpanel" aria-labelledby="content-tab">
                         <div class="swiper pricing-swiper">
-                            <div class="swiper-wrapper spacing-60 pt-0">
+                            <div class="swiper-wrapper">
                                 <div class="swiper-slide">
                                     <div class="package-item is-featured">
                                         <div class="package-header"><span>Basic Content</span>
@@ -831,7 +841,7 @@
 
                     <div class="tab-pane fade" id="marketing" role="tabpanel" aria-labelledby="marketing-tab">
                         <div class="swiper pricing-swiper">
-                            <div class="swiper-wrapper spacing-60 pt-0">
+                            <div class="swiper-wrapper">
                                 <div class="swiper-slide">
                                     <div class="package-item is-featured">
                                         <div class="package-header"><span>Starter Marketing</span>
@@ -1098,7 +1108,7 @@
 
 <section class="best spacing-100">
     <div class="container">
-        <div class="row">
+        <div class="row cust-gap">
             <div class="col-lg-2">
                 <div class="best_one">
                     <p class="web-color">We bring standout immersive experiences to everyone, everywhere.</p>
@@ -1150,12 +1160,12 @@
 <section class="reviews spacing-100">
     <div class="container">
         <div class="row justify-content-between cust-gap">
-            <div class="col-lg-6 col-md-6 col-12">
+            <div class="col-lg-6 col-md-7 col-12">
                 <div class="testi-head">
                     <h2 class="web-title">Clients Review</h2>
                 </div>
             </div>
-            <div class="col-lg-3 col-md-3 col-12">
+            <div class="col-lg-3 col-md-5 col-12">
                 <p>Vintage Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
             </div>
         </div>
@@ -1284,4 +1294,5 @@
         </div>
     </div>
 </section>
+
 <?php include 'footer.php'; ?>

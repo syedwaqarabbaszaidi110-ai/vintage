@@ -1,9 +1,9 @@
 <footer class="footer spacing-80 pb-0" style="background: var(--c3);">
     <div class="container">
         <div class="row justify-content-between align-items-center">
-            <div class="col-lg-6 col-md-9 col-12">
+            <div class="col-lg-6 col-md-12 col-12">
                 <div class="fot-top-head">
-                    <h2 class="web-title" style="color: var(--c2);">Let’s Build Something Together</h2>
+                    <h2 class="web-title" style="color: var(--c2);">Let's Build Something Together</h2>
                     <div class="fotter-btn">
                         <a href="javascript:;" class="hover-btn-2" style="border-color: var(--c2);">
                             <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
@@ -101,16 +101,16 @@
             </div>
         </div>
         <div class="row justify-content-between align-items-center gx-0">
-            <div class="col-lg-4 col-md-6 col-6">
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
                 <div class="footer-bottom">
                     <span style="color: var(--c4);">© 2026 Vintage Solutions. All Rights Reserved</span>
                 </div>
             </div>
-            <div class="col-lg-4 col-md-6 col-6">
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
                 <div class="footer-bottom text-right">
                     <ul>
-                        <li><a href="term.php" >Terms & Conditions</a></li>
-                        <li><a href="privacy.php" >Privacy Policy</a></li>
+                        <li><a href="term.php">Terms & Conditions</a></li>
+                        <li><a href="privacy.php">Privacy Policy</a></li>
                     </ul>
                 </div>
             </div>
@@ -119,16 +119,13 @@
 </footer>
 
 </div>
-<!-- jQuery -->
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<!-- Bootstrap -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-<!-- GSAP Core -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<!-- =========================jQuery========================= -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- =========================Bootstrap JS========================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<!-- =========================Swiper========================= -->
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<<<<<<< HEAD
 <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
 <script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
@@ -153,6 +150,15 @@
 
 <!-- Your custom JS -->
 <script src="assets/js/cursor-loader-animations.js"></script>
+=======
+<!-- =========================GSAP Plugins========================= -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/TextPlugin.min.js"></script>
+<!-- Lenis (smooth scroll) -->
+<script src="https://unpkg.com/lenis@1.3.25/dist/lenis.min.js"></script>
+<!-- =========================Theme JS========================= -->
+>>>>>>> 4341cd0 (Home Page Done with Responcive)
 <script src="assets/js/theme.js"></script>
 
 
