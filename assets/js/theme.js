@@ -301,10 +301,10 @@ const swiperConfig = {
     pagination: { el: '.swiper-pagination', clickable: true },
     navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
     breakpoints: {
-        320: { slidesPerView: 1.3, spaceBetween: 18 },
-        480: { slidesPerView: 2.3, spaceBetween: 18 },
-        768: { slidesPerView: 2.5, spaceBetween: 20 },
-        992: { slidesPerView: 2.8, spaceBetween: 22 },
+        320: { slidesPerView: 1, spaceBetween: 0 },
+        575: { slidesPerView: 2, spaceBetween: 15 },
+        768: { slidesPerView: 2.2, spaceBetween: 18 },
+        992: { slidesPerView: 2.5, spaceBetween: 22 },
         1200: { slidesPerView: 3, spaceBetween: 20 }
     }
 };
@@ -378,8 +378,7 @@ const testSlider = new Swiper('.testslider', {
     loop: true,
     breakpoints: {
         320: { slidesPerView: 1.2 },
-        480: { slidesPerView: 2.2 },
-        768: { slidesPerView: 3 },
+        768: { slidesPerView: 2.3 },
         1200: { slidesPerView: 2.8 }
     }
 });
@@ -398,8 +397,8 @@ const portfolioSwiper = new Swiper('.portfolioSwiper', {
         pauseOnMouseEnter: false
     },
     breakpoints: {
-        320: { slidesPerView: 5 },
-        768: { slidesPerView: 6 },
+        320: { slidesPerView: 4.5 },
+        768: { slidesPerView: 5 },
         992: { slidesPerView: 7 },
         1200: { slidesPerView: 9.6 }
     }
@@ -589,6 +588,150 @@ const portfolioSwiper = new Swiper('.portfolioSwiper', {
 
         item.addEventListener('mouseenter', () => tl.play());
         item.addEventListener('mouseleave', () => tl.reverse());
+    });
+})();
+
+// ============================================================
+// 16. SIGNATURE MARQUEE
+// ============================================================
+(function awMarquee() {
+    const track = document.getElementById('awMarquee');
+    const wrap = document.querySelector('.aw-marquee-wrap');
+    if (!track || !wrap) return;
+
+    let marqueeTween;
+
+    function buildMarquee() {
+        if (marqueeTween) marqueeTween.kill();
+        gsap.set(track, { x: 0 });
+
+        const distance = track.scrollWidth / 2;
+
+        marqueeTween = gsap.to(track, {
+            x: -distance,
+            duration: distance / 60,
+            ease: 'none',
+            repeat: -1
+        });
+    }
+
+    buildMarquee();
+
+    gsap.fromTo(wrap,
+        { opacity: 0, y: 24 },
+        {
+            opacity: 1,
+            y: 0,
+            duration: 0.9,
+            ease: 'power3.out',
+            scrollTrigger: {
+                trigger: wrap,
+                start: 'top 95%',
+                once: true
+            }
+        }
+    );
+
+    wrap.addEventListener('mouseenter', () => {
+        if (marqueeTween) gsap.to(marqueeTween, { timeScale: 0.25, duration: 0.6, ease: 'power2.out' });
+    });
+    wrap.addEventListener('mouseleave', () => {
+        if (marqueeTween) gsap.to(marqueeTween, { timeScale: 1, duration: 0.6, ease: 'power2.out' });
+    });
+
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(buildMarquee, 250);
+    });
+})();
+// ============================================================
+// 17. PORTFOLIO GRID (FILTER + REVEAL)
+// ============================================================
+(function awPortfolioGrid() {
+    const grid = document.getElementById('awGrid');
+    const filterBar = document.getElementById('awFilters');
+    if (!grid || !filterBar) return;
+
+    const cards = gsap.utils.toArray(grid.querySelectorAll('.aw-card'));
+    const filterBtns = gsap.utils.toArray(filterBar.querySelectorAll('.aw-filter-btn'));
+
+    // --- entrance reveal on scroll ---
+    gsap.set(cards, { opacity: 0, y: 60, scale: 0.94, filter: 'blur(8px)' });
+
+    ScrollTrigger.batch(cards, {
+        start: 'top 90%',
+        once: true,
+        onEnter: (batch) => {
+            gsap.to(batch, {
+                opacity: 1,
+                y: 0,
+                scale: 1,
+                filter: 'blur(0px)',
+                duration: 0.9,
+                ease: 'power3.out',
+                stagger: 0.12,
+                overwrite: 'auto'
+            });
+        }
+    });
+
+    // --- per-card hover (image zoom + arrow slide) ---
+    cards.forEach((card) => {
+        const img = card.querySelector('img');
+        const arrow = card.querySelector('.aw-card-arrow');
+        const overlay = card.querySelector('.aw-card-overlay');
+
+        const hoverTl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out', duration: 0.5 } });
+        hoverTl.to(img, { scale: 1.08 }, 0);
+        if (overlay) hoverTl.to(overlay, { y: -6 }, 0);
+        if (arrow) hoverTl.to(arrow, { x: 6, rotation: 45 }, 0);
+
+        card.addEventListener('mouseenter', () => hoverTl.play());
+        card.addEventListener('mouseleave', () => hoverTl.reverse());
+    });
+
+    // --- filter switching ---
+    filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            if (btn.classList.contains('is-active')) return;
+
+            filterBtns.forEach((b) => b.classList.remove('is-active'));
+            btn.classList.add('is-active');
+
+            const filter = btn.dataset.filter;
+            const toHide = cards.filter((card) => filter !== 'all' && card.dataset.cat !== filter);
+            const toShow = cards.filter((card) => filter === 'all' || card.dataset.cat === filter);
+
+            const tl = gsap.timeline();
+
+            tl.to(cards, {
+                opacity: 0,
+                y: 24,
+                scale: 0.96,
+                filter: 'blur(6px)',
+                duration: 0.35,
+                ease: 'power2.in',
+                stagger: 0.03,
+                onComplete: () => {
+                    toHide.forEach((card) => { card.style.display = 'none'; });
+                    toShow.forEach((card) => { card.style.display = ''; });
+                    ScrollTrigger.refresh();
+                }
+            })
+                .fromTo(toShow,
+                    { opacity: 0, y: 24, scale: 0.96, filter: 'blur(6px)' },
+                    {
+                        opacity: 1,
+                        y: 0,
+                        scale: 1,
+                        filter: 'blur(0px)',
+                        duration: 0.55,
+                        ease: 'power3.out',
+                        stagger: 0.06
+                    }
+                );
+        });
     });
 })();
 

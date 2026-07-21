@@ -19,7 +19,7 @@
             <div class="col-lg-12">
                 <div class="banner-head-content">
                     <div class="main-banner-left">
-                        <h1 class="web-title" style="border-right: 1px solid var(--c1);">vintage</h1>
+                        <h1 class="web-title" style="border-right: 1px solid var(--c1);">Vintage</h1>
                         <div class="banner-head-content">
                             <p>we turn idea into aesthetics </p>
                         </div>
@@ -35,11 +35,11 @@
             </div>
         </div>
         <div class="row justify-content-between align-items-end">
-            <div class="col-lg-4 col-md-12 col-12">
+            <div class="col-lg-4 col-12">
                 <div class="banner-bottom">
-                    <p class="web-color">Vintage Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p class="web-color">Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
                     <div class="banner-btn">
-                        <a href="javascript:;" class="hover-btn-2">
+                        <a href="contact.php" class="hover-btn-2">
                             Let’s create
                             <div class="icon">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="27" height="15" viewBox="0 0 27 15" fill="none">
@@ -50,7 +50,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-lg-4 col-md-12 col-12">
+            <div class="col-lg-4 col-12">
                 <div class="counter-main">
                     <div class="counter-box">
                         <span class="counter">08<span class="plus">+</span></span>
@@ -78,7 +78,7 @@
                     <div class="img">
                         <img src="assets/images/landing/Discover.webp" alt="">
                     </div>
-                    <p>Vintage Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
                 </div>
             </div>
             <div class="col-lg-8 col-md-8 col-12">
@@ -90,7 +90,7 @@
                         </div>
                         <p>We bring standout immersiveexperiences to everyone,everywhere.</p>
                         <div class="icon fotter-btn">
-                            <a href="javascript:;" class="hover-btn-2" style="border-color: var(--c3);">
+                            <a href="about-us.php" class="hover-btn-2" style="border-color: var(--c3);">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
                                     <path d="M5.27574 43.8229L48.5986 0.5M48.5986 48.5986V0.5H0.5" stroke="black" stroke-linecap="round" stroke-linejoin="round"></path>
                                 </svg>
@@ -145,7 +145,7 @@
             <div class="col-lg-12">
                 <div class="pricing-head text-center">
                     <h2 class="web-title">Our Affordable Pricing</h2>
-                    <p>Vintage Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
                 </div>
             </div>
         </div>
@@ -212,7 +212,7 @@
                                                 <li>Consectetur adipiscing elit, sed do</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
 
@@ -236,7 +236,7 @@
                                                 <li>Consectetur adipiscing elit, sed do</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
 
@@ -260,7 +260,7 @@
                                                 <li>Consectetur adipiscing elit, sed do</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
 
@@ -297,7 +297,7 @@
                                                 <li>100% Money Back Guarantee *</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Order Now</a></div>
                                     </div>
                                 </div>
 
@@ -328,7 +328,7 @@
                                                 <li>100% Money Back Guarantee *</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Order Now</a></div>
                                     </div>
                                 </div>
 
@@ -364,7 +364,7 @@
                                                 <li>100% Money Back Guarantee *</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Order Now</a></div>
                                     </div>
                                 </div>
 
@@ -407,7 +407,7 @@
                                                 <li>100% Money Back Guarantee *</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Order Now</a></div>
                                     </div>
                                 </div>
 
@@ -445,7 +445,7 @@
                                                 <li>100% Money Back Guarantee *</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Order Now</a></div>
                                     </div>
                                 </div>
 
@@ -474,7 +474,7 @@
                                                 <li>100% Money Back Guarantee *</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Order Now</a></div>
                                     </div>
                                 </div>
 
@@ -509,7 +509,7 @@
                                                 <li>100% Money Back Guarantee *</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Order Now</a></div>
                                     </div>
                                 </div>
 
@@ -582,7 +582,7 @@
                                                 <li>100% Money Back Guarantee *</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Order Now</a></div>
                                     </div>
                                 </div>
 
@@ -609,7 +609,7 @@
                                                 <li>2 Revisions</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -627,7 +627,7 @@
                                                 <li>5 Revisions</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -645,7 +645,7 @@
                                                 <li>Unlimited Revisions</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                             </div>
@@ -671,7 +671,7 @@
                                                 <li>Monthly Report</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -689,7 +689,7 @@
                                                 <li>Bi-Weekly Report</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -707,7 +707,7 @@
                                                 <li>Dedicated SEO Manager</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                             </div>
@@ -733,7 +733,7 @@
                                                 <li>2 Revisions</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -751,7 +751,7 @@
                                                 <li>4 Revisions</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -769,7 +769,7 @@
                                                 <li>Unlimited Revisions</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                             </div>
@@ -795,7 +795,7 @@
                                                 <li>1 Revision</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -812,7 +812,7 @@
                                                 <li>3 Revisions</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -830,7 +830,7 @@
                                                 <li>Unlimited Revisions</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                             </div>
@@ -856,7 +856,7 @@
                                                 <li>Monthly Report</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -874,7 +874,7 @@
                                                 <li>Bi-Weekly Report</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
@@ -892,7 +892,7 @@
                                                 <li>Dedicated Manager</li>
                                             </ul>
                                         </div>
-                                        <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
                                 </div>
                             </div>
@@ -903,7 +903,7 @@
 
                 </div>
                 <div class="pack-btn-main text-center">
-                    <a href="javascript:;" class="hover-btn-2">View All</a>
+                    <a href="pricing.php" class="hover-btn-2">View All</a>
                 </div>
             </div>
         </div>
@@ -918,7 +918,7 @@
             <div class="col-lg-12">
                 <div class="pricing-head text-center">
                     <h2 class="web-title">Our Work</h2>
-                    <p>Vintage Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
                 </div>
             </div>
         </div>
@@ -1099,7 +1099,7 @@
                     </div>
                 </div>
                 <div class="pack-btn-main text-center">
-                    <a href="javascript:;" class="hover-btn-2">View All</a>
+                    <a href="our-work.php" class="hover-btn-2">View All</a>
                 </div>
             </div>
         </div>
@@ -1137,7 +1137,7 @@
                         </li>
                     </ul>
                     <div class="banner-btn text-center">
-                        <a href="javascript:;" class="hover-btn-2">
+                        <a href="contact.php" class="hover-btn-2">
                             Let’s create
                             <div class="icon">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="27" height="15" viewBox="0 0 27 15" fill="none">
@@ -1160,13 +1160,13 @@
 <section class="reviews spacing-100">
     <div class="container">
         <div class="row justify-content-between cust-gap">
-            <div class="col-lg-6 col-md-7 col-12">
+            <div class="col-lg-7 col-md-7 col-12">
                 <div class="testi-head">
                     <h2 class="web-title">Clients Review</h2>
                 </div>
             </div>
             <div class="col-lg-3 col-md-5 col-12">
-                <p>Vintage Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
             </div>
         </div>
     </div>
@@ -1288,7 +1288,7 @@
                     </div>
                 </div>
                 <div class="pack-btn-main text-center">
-                    <a href="javascript:;" class="hover-btn-2">View All</a>
+                    <a href="testimonial.php" class="hover-btn-2">View All</a>
                 </div>
             </div>
         </div>
