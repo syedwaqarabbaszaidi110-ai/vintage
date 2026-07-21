@@ -4282,7 +4282,7 @@ fieldset:disabled .btn {
 }
 .accordion-item {
   color: var(--bs-accordion-color);
-  border-bottom: 1px solid var(--c2);
+  border-bottom: 1px solid var(--c5);
 }
 .accordion-item:not(:first-of-type) {
   border-top: 0;
