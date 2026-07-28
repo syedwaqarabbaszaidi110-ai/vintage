@@ -92,7 +92,7 @@
                                 <p>Claim your refund specifying your concern by contacting us via any of the following three modes:</p>
 
                                 <ul>
-                                    <li>Dialing our number <a href="tel:+44 7429 916018">+44 7429 916018</a>or speak with your respective Project Manager to initiate a refund.</li>
+                                    <li>Dialing our number <a href="tel:+447988584923">+44 7988584923</a>or speak with your respective Project Manager to initiate a refund.</li>
                                     <li>Sending an Email to your Project Manager to initiate a</li>
                                     <li>Once your refund request is received we will try to resolve your concern by virtue of our revision policy immediately or else will email you a refund request approval from our refund department. After the refund, your rights to the said product would be obtained by Vintage Design Lab and you would not be able to use any version of the Let us also specify that:</li>
                                     <li>Since the rights of that product would now be transferred to Vintage Design Lab, you agree that you will have no right (direct or indirect) to use any response or other content, work product or media, nor will you have any ownership interest in or to the same.</li>
