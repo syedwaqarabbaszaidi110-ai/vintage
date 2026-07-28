@@ -80,7 +80,7 @@
                             </div>
                             <div>
                                 <h4>Phone</h4>
-                                <a href="tel:+923001234567">+92 300 1234567</a>
+                                <a href="tel:+447988584923">+44 7988584923</a>
                             </div>
                         </li>
 
@@ -90,7 +90,7 @@
                             </div>
                             <div>
                                 <h4>Email</h4>
-                                <a href="mailto:info@example.com">info@example.com</a>
+                                <a href="mailto:info@vintagedesignlab.co.uk">info@vintagedesignlab.co.uk</a>
                             </div>
                         </li>
 
@@ -100,7 +100,7 @@
                             </div>
                             <div>
                                 <h4>Address</h4>
-                                <p>Karachi, Pakistan</p>
+                                <p>42 Baker Street, London, UK</p>
                             </div>
                         </li>
                     </ul>

@@ -8,7 +8,7 @@
                 <div class="col-lg-12">
                     <div class="banner-content-inner">
                         <h1 class="banner-title">Terms & Conditions</h1>
-                        <p class="banner-desc">Welcome to Webista. These Terms & Conditions govern your use of our website, products, and services. By accessing or using our website, you agree to comply with these terms. If you do not agree with any part of these terms, please refrain from using our services.</p>
+                        <p class="banner-desc">Welcome to Vintage Design Lab. These Terms & Conditions govern your use of our website, products, and services. By accessing or using our website, you agree to comply with these terms. If you do not agree with any part of these terms, please refrain from using our services.</p>
                     </div>
                 </div>
             </div>
@@ -31,7 +31,7 @@
                             <span class="terms-num">01</span>
                             <div class="terms-body">
                                 <h3>Refund Policy / Money Back Guarantee</h3>
-                                <p>Webista offers a Money Back Guarantee on design services. Customers can claim their money paid for the service back in case of dissatisfaction.</p>
+                                <p>Vintage Design Lab offers a Money Back Guarantee on design services. Customers can claim their money paid for the service back in case of dissatisfaction.</p>
                             </div>
                         </li>
 
@@ -70,7 +70,7 @@
                                     <li>Once a client has accepted multiple sets of revisions (for any service), refund will not be applicable.</li>
                                     <li>No refund request will be entertained after 120 hours of your initial design delivery, however since we believe in 100% customer satisfaction you`re encouraged to contact us in case of any concern.</li>
                                     <li>For video animation packages no refund request will be entertained after the designing of the storyboard.</li>
-                                    <li>All refund requests should be communicated to the support department. Webista, based on the violation of your user agreement reserves the right to approve/disapprove your request on an individual case to case basis.</li>
+                                    <li>All refund requests should be communicated to the support department. Vintage Design Lab, based on the violation of your user agreement reserves the right to approve/disapprove your request on an individual case to case basis.</li>
                                     <li>Services not related to design services are not eligible for refunds under any circumstances. They are not covered under our 100% money back If such a service is acquired as part of a Package Deal of any kind, they cannot be used to request a refund on the entire package. Examples of such services are as follows:</li>
                                     <li>Website Emails Hosting</li>
                                     <li>Website SSL Certificates</li>
@@ -80,7 +80,7 @@
                                     <li>Social Media Marketing</li>
                                     <li>Google AdWords Campaigns</li>
                                 </ul>
-                                <p>For services that are not covered under the 100% refund policy in case of dissatisfaction Webista management after review the project may choose to offer a partial refund to the client.</p>
+                                <p>For services that are not covered under the 100% refund policy in case of dissatisfaction Vintage Design Lab management after review the project may choose to offer a partial refund to the client.</p>
                             </div>
                         </li>
 
@@ -94,9 +94,9 @@
                                 <ul>
                                     <li>Dialing our number <a href="tel:+44 7429 916018">+44 7429 916018</a>or speak with your respective Project Manager to initiate a refund.</li>
                                     <li>Sending an Email to your Project Manager to initiate a</li>
-                                    <li>Once your refund request is received we will try to resolve your concern by virtue of our revision policy immediately or else will email you a refund request approval from our refund department. After the refund, your rights to the said product would be obtained by Webista and you would not be able to use any version of the Let us also specify that:</li>
-                                    <li>Since the rights of that product would now be transferred to Webista, you agree that you will have no right (direct or indirect) to use any response or other content, work product or media, nor will you have any ownership interest in or to the same.</li>
-                                    <li>The refund approval will be at discretion of Webista Management.</li>
+                                    <li>Once your refund request is received we will try to resolve your concern by virtue of our revision policy immediately or else will email you a refund request approval from our refund department. After the refund, your rights to the said product would be obtained by Vintage Design Lab and you would not be able to use any version of the Let us also specify that:</li>
+                                    <li>Since the rights of that product would now be transferred to Vintage Design Lab, you agree that you will have no right (direct or indirect) to use any response or other content, work product or media, nor will you have any ownership interest in or to the same.</li>
+                                    <li>The refund approval will be at discretion of Vintage Design Lab Management.</li>
                                     <li>Management’s decision on the matter will be final.</li>
                                 </ul>
                             </div>
@@ -106,7 +106,7 @@
                             <span class="terms-num">05</span>
                             <div class="terms-body">
                                 <h3>Project Proposal / Manifesto</h3>
-                                <p>Webista provides a personalized and convenient platform for users to submit project proposals directly through the “Talk to Us” page. Users can easily fill out the project requirements form and communicate with our team using the provided online and offline contact options for further assistance.</p>
+                                <p>Vintage Design Lab provides a personalized and convenient platform for users to submit project proposals directly through the “Talk to Us” page. Users can easily fill out the project requirements form and communicate with our team using the provided online and offline contact options for further assistance.</p>
                             </div>
                         </li>
 
@@ -114,7 +114,7 @@
                             <span class="terms-num">06</span>
                             <div class="terms-body">
                                 <h3>Backup and Data Loss</h3>
-                                <p>By using this website, users acknowledge that they do so at their own risk. Webista shall not be held responsible for any data loss that may occur. Users agree to take full responsibility for their use of the website and any resulting consequences.</p>
+                                <p>By using this website, users acknowledge that they do so at their own risk. Vintage Design Lab shall not be held responsible for any data loss that may occur. Users agree to take full responsibility for their use of the website and any resulting consequences.</p>
                             </div>
                         </li>
 
@@ -122,13 +122,13 @@
                             <span class="terms-num">07</span>
                             <div class="terms-body">
                                 <h3>Endorsement</h3>
-                                <p>By using this website, you agree to defend, indemnify, and hold harmless Webista, including its directors, officers, employees, and representatives, against any loss, damage, or cost (including reasonable legal fees) arising from third-party claims related to your use of this website or your shared content.</p>
+                                <p>By using this website, you agree to defend, indemnify, and hold harmless Vintage Design Lab, including its directors, officers, employees, and representatives, against any loss, damage, or cost (including reasonable legal fees) arising from third-party claims related to your use of this website or your shared content.</p>
                                 <p>This indemnification is in addition to any required under the Dispute Policy.</p>
-                                <p>Webista does not claim ownership of any content you provide or share.</p>
-                                <p>If you share your website or related content with Webista for project purposes, all such materials remain your sole property.</p>
-                                <p>Webista will not be held responsible for the content you present on your domain or website.</p>
+                                <p>Vintage Design Lab does not claim ownership of any content you provide or share.</p>
+                                <p>If you share your website or related content with Vintage Design Lab for project purposes, all such materials remain your sole property.</p>
+                                <p>Vintage Design Lab will not be held responsible for the content you present on your domain or website.</p>
                                 <p>All your logos, brand names, graphics, design themes, trademarks, text, images, visuals, and other creative elements remain your intellectual property.</p>
-                                <p>Webista does not claim ownership over them in any form.</p>
+                                <p>Vintage Design Lab does not claim ownership over them in any form.</p>
                             </div>
                         </li>
 
@@ -136,9 +136,9 @@
                             <span class="terms-num">08</span>
                             <div class="terms-body">
                                 <h3>Accountability</h3>
-                                <p>Webista shall not be held liable for any damages, including incidental or consequential damages, that may arise due to downtime, unavailability, or deletion of any website from Webista’ servers. The extent of damages shall be limited to the immediate termination of the service in question.</p>
+                                <p>Vintage Design Lab shall not be held liable for any damages, including incidental or consequential damages, that may arise due to downtime, unavailability, or deletion of any website from Vintage Design Lab’ servers. The extent of damages shall be limited to the immediate termination of the service in question.</p>
                                 <p>Our expert team works diligently to maintain smooth, bug-free website operations to ensure an optimal browsing experience for all users.</p>
-                                <p>Webista disclaims any and all liability resulting from, but not limited to:</p>
+                                <p>Vintage Design Lab disclaims any and all liability resulting from, but not limited to:</p>
 
                                 <ul>
                                     <li>Delays or interruptions in website access.</li>
@@ -147,7 +147,7 @@
                                     <li>Errors, omissions, or inaccuracies in any information or service provided.</li>
                                     <li>Deletion or failure to store email messages.</li>
                                     <li>Inability to access or use our mail services.</li>
-                                    <li>Losses resulting from the use of Webista’ mail or website services.</li>
+                                    <li>Losses resulting from the use of Vintage Design Lab’ mail or website services.</li>
                                     <li>Any loss or liability incurred in connection with processing applications or requests for our services.</li>
                                 </ul>
                             </div>
@@ -157,13 +157,13 @@
                             <span class="terms-num">09</span>
                             <div class="terms-body">
                                 <h3>Denial</h3>
-                                <p>Webista shall be the sole arbitrator in determining what constitutes a violation of these Terms and Conditions.</p>
+                                <p>Vintage Design Lab shall be the sole arbitrator in determining what constitutes a violation of these Terms and Conditions.</p>
                                 <p>The company reserves the right to refuse, cancel, or suspend services at its sole discretion.</p>
                                 <p>If any provision of this Agreement is deemed invalid, such invalidity shall not affect the remainder of the Agreement.</p>
-                                <p>Webista reserves the right to replace any invalid provision with one that reflects, as closely as possible, the original purpose and intent.</p>
-                                <p>Webista may amend these Terms and Conditions at any time without prior notice.</p>
+                                <p>Vintage Design Lab reserves the right to replace any invalid provision with one that reflects, as closely as possible, the original purpose and intent.</p>
+                                <p>Vintage Design Lab may amend these Terms and Conditions at any time without prior notice.</p>
                                 <p>Users are strongly advised to review this document periodically to stay informed about updates or modifications.</p>
-                                <p>This Agreement supersedes all prior proposals, agreements, and communications between Webista and the user regarding the use of the website.</p>
+                                <p>This Agreement supersedes all prior proposals, agreements, and communications between Vintage Design Lab and the user regarding the use of the website.</p>
                             </div>
                         </li>
 
@@ -171,9 +171,9 @@
                             <span class="terms-num">10</span>
                             <div class="terms-body">
                                 <h3>Copyrights and Trademarks</h3>
-                                <p>By providing logos, brand names, graphics, design themes, trademarks, text, images, visuals, or other content to Webista for inclusion in a website or related materials, the customer affirms they have full copyright and/or trademark permissions for such materials.Ownership of these materials remains with the customer.</p>
-                                <p>Any creative work, images, or content designed by Webista on behalf of a customer remain the property of Webista and/or its suppliers. Customers may request written permission from Webista to use such materials for other purposes, and approval will be granted at the company’s discretion. All permissions must be obtained in writing prior to use.</p>
-                                <p>Users agree to indemnify and hold Webista harmless from any claims resulting from the user’s failure to obtain appropriate copyright or trademark permissions for submitted materials.</p>
+                                <p>By providing logos, brand names, graphics, design themes, trademarks, text, images, visuals, or other content to Vintage Design Lab for inclusion in a website or related materials, the customer affirms they have full copyright and/or trademark permissions for such materials.Ownership of these materials remains with the customer.</p>
+                                <p>Any creative work, images, or content designed by Vintage Design Lab on behalf of a customer remain the property of Vintage Design Lab and/or its suppliers. Customers may request written permission from Vintage Design Lab to use such materials for other purposes, and approval will be granted at the company’s discretion. All permissions must be obtained in writing prior to use.</p>
+                                <p>Users agree to indemnify and hold Vintage Design Lab harmless from any claims resulting from the user’s failure to obtain appropriate copyright or trademark permissions for submitted materials.</p>
 
                             </div>
                         </li>
@@ -182,18 +182,18 @@
                             <span class="terms-num">11</span>
                             <div class="terms-body">
                                 <h3>Predominant Cognizance</h3>
-                                <p>This document represents the complete and final agreement between Webista and its users regarding the use of this website. It supersedes all prior oral or written communications, proposals, or understandings related to its subject matter.</p>
+                                <p>This document represents the complete and final agreement between Vintage Design Lab and its users regarding the use of this website. It supersedes all prior oral or written communications, proposals, or understandings related to its subject matter.</p>
                                 <p>For further information or inquiries regarding these Terms and Conditions, please contact us at:</p>
 
                                 <p>
                                     <span class="has-icon has-icon-telephone"><a href="tel:+447988584923">+44 7988584923</a></span>
                                 </p>
 
-                                <p><span class="has-icon has-icon-email"><a href="mailto:info@webistasolutions.co.uk"><span>info@webistasolutions.co.uk</span></a></span></p>
+                                <p><span class="has-icon has-icon-email"><a href="mailto:info@vintagedesignlab.co.uk"><span>info@vintagedesignlab.co.uk</span></a></span></p>
                                 <p>
-                                    Webista Solutions, Registered in United Kingdom
+                                    Vintage Design Lab, Registered in United Kingdom
                                     <br>Registered
-                                    Office: 167-169 Great Portland Street Fifth Floor, London, England, W1W 5PF
+                                    Office: 42 Baker Street, London, UK
                                 </p>
                             </div>
                         </li>
