@@ -8,7 +8,7 @@
                 <div class="col-lg-12">
                     <div class="banner-content-inner">
                         <h1 class="banner-title">Terms & Conditions</h1>
-                        <p class="banner-desc">Welcome to Vintage Design Lab. These Terms & Conditions govern your use of our website, products, and services. By accessing or using our website, you agree to comply with these terms. If you do not agree with any part of these terms, please refrain from using our services.</p>
+                        <p class="banner-desc">Welcome to Webista. These Terms & Conditions govern your use of our website, products, and services. By accessing or using our website, you agree to comply with these terms. If you do not agree with any part of these terms, please refrain from using our services.</p>
                     </div>
                 </div>
             </div>
@@ -18,7 +18,7 @@
 <!-- BANNER END -->
 
 <!-- TERMS & CONDITIONS START -->
-<section class="terms spacing-100 position-relative">
+<section class="terms spacing-100  position-relative">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-12">
@@ -30,226 +30,173 @@
                         <li class="terms-item">
                             <span class="terms-num">01</span>
                             <div class="terms-body">
-                                <h3>Acceptance of Terms</h3>
-                                <p>
-                                    By accessing this website, you acknowledge that you have read,
-                                    understood, and agreed to be bound by these Terms & Conditions,
-                                    our Privacy Policy, and any additional policies referenced herein.
-                                </p>
+                                <h3>Refund Policy / Money Back Guarantee</h3>
+                                <p>Webista offers a Money Back Guarantee on design services. Customers can claim their money paid for the service back in case of dissatisfaction.</p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">02</span>
                             <div class="terms-body">
-                                <h3>Services Overview</h3>
-                                <p>
-                                    Vintage Design Lab provides digital services including but not limited to web
-                                    development, mobile application development, UI/UX design, branding,
-                                    digital marketing, and technology consulting.
-                                </p>
+                                <h3>All refund requests will be fulfilled as per the following arrangement:</h3>
+                                <ul>
+                                    <li>You make a refund request when the initial concepts are However, once you approve or request changes in the initial designs, the refund offer becomes void and refund request will not be entertained.</li>
+                                    <li>If request for refund is made before the delivery of initial design concepts, then you would be eligible for Full Refund (less 10% service & processing fee).</li>
+                                    <li>If a request for refund is made within 48 hours, you would be eligible for 66% refund (less 10% service & processing fee).</li>
+                                    <li>If request for refund is made between 48- 120 hours of the initial design delivery, you would be eligible for a 33% refund (less 10% service & processing fee).</li>
+                                </ul>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">03</span>
                             <div class="terms-body">
-                                <h3>User Responsibilities</h3>
-                                <p>
-                                    Users agree to provide accurate information and ensure that all data,
-                                    files, and materials shared with us are lawful and do not infringe
-                                    upon third-party rights.
-                                </p>
+                                <h3>All refund requests will be fulfilled as per the following arrangement:</h3>
+
+                                <ul>
+                                    <li>You have chosen a special or a custom</li>
+                                    <li>The primary design concept (for any service) has been</li>
+                                    <li>You have demanded revisions beyond the initial design concepts (logo or website).</li>
+                                    <li>The designs (logo or website) have been</li>
+                                    <li>The website has been designed, developed and deployed</li>
+                                    <li>The company has not been contacted for more than 2 weeks without notice. No refund request will be entertained if you have not taken any action on your order for 2 weeks after placing your However, if you want to reactivate your order, you will be charged a certain fee depending on your project.</li>
+                                    <li>If the project placed on hold upon customer request, the refund will be</li>
+                                    <li>Company’s policies, or policy, has been</li>
+                                    <li>Other company or designer has been approached for the same</li>
+                                    <li>The creative brief is lacking in required information from the client</li>
+                                    <li>A complete design change has been demanded and</li>
+                                    <li>The business is closing or changing name or</li>
+                                    <li>Reasons such as ‘change of mind’, ‘disagreement with partner’ or other reasons that do not pertain to the service provided will not be subject to refund under any</li>
+                                    <li>Once a client has accepted multiple sets of revisions (for any service), refund will not be applicable.</li>
+                                    <li>No refund request will be entertained after 120 hours of your initial design delivery, however since we believe in 100% customer satisfaction you`re encouraged to contact us in case of any concern.</li>
+                                    <li>For video animation packages no refund request will be entertained after the designing of the storyboard.</li>
+                                    <li>All refund requests should be communicated to the support department. Webista, based on the violation of your user agreement reserves the right to approve/disapprove your request on an individual case to case basis.</li>
+                                    <li>Services not related to design services are not eligible for refunds under any circumstances. They are not covered under our 100% money back If such a service is acquired as part of a Package Deal of any kind, they cannot be used to request a refund on the entire package. Examples of such services are as follows:</li>
+                                    <li>Website Emails Hosting</li>
+                                    <li>Website SSL Certificates</li>
+                                    <li>Website Domain</li>
+                                    <li>Website Maintenance</li>
+                                    <li>Website SEO</li>
+                                    <li>Social Media Marketing</li>
+                                    <li>Google AdWords Campaigns</li>
+                                </ul>
+                                <p>For services that are not covered under the 100% refund policy in case of dissatisfaction Webista management after review the project may choose to offer a partial refund to the client.</p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">04</span>
                             <div class="terms-body">
-                                <h3>Intellectual Property</h3>
-                                <p>
-                                    All content, trademarks, logos, graphics, and materials displayed on
-                                    this website remain the exclusive property of Vintage Design Lab unless otherwise stated.
-                                </p>
+                                <h3>How to claim your Refund:</h3>
+                                <p>To assure your refund request is approved, please make sure you meet the following requirements</p>
+                                <p>Claim your refund specifying your concern by contacting us via any of the following three modes:</p>
+
+                                <ul>
+                                    <li>Dialing our number <a href="tel:+44 7429 916018">+44 7429 916018</a>or speak with your respective Project Manager to initiate a refund.</li>
+                                    <li>Sending an Email to your Project Manager to initiate a</li>
+                                    <li>Once your refund request is received we will try to resolve your concern by virtue of our revision policy immediately or else will email you a refund request approval from our refund department. After the refund, your rights to the said product would be obtained by Webista and you would not be able to use any version of the Let us also specify that:</li>
+                                    <li>Since the rights of that product would now be transferred to Webista, you agree that you will have no right (direct or indirect) to use any response or other content, work product or media, nor will you have any ownership interest in or to the same.</li>
+                                    <li>The refund approval will be at discretion of Webista Management.</li>
+                                    <li>Management’s decision on the matter will be final.</li>
+                                </ul>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">05</span>
                             <div class="terms-body">
-                                <h3>Project Deliverables</h3>
-                                <p>
-                                    Ownership of project deliverables will transfer to the client only after
-                                    full payment has been received, unless otherwise agreed in writing.
-                                </p>
+                                <h3>Project Proposal / Manifesto</h3>
+                                <p>Webista provides a personalized and convenient platform for users to submit project proposals directly through the “Talk to Us” page. Users can easily fill out the project requirements form and communicate with our team using the provided online and offline contact options for further assistance.</p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">06</span>
                             <div class="terms-body">
-                                <h3>Payment Terms</h3>
-                                <p>
-                                    Payments must be made according to the agreed milestones. Delayed payments
-                                    may result in project suspension or delivery delays.
-                                </p>
+                                <h3>Backup and Data Loss</h3>
+                                <p>By using this website, users acknowledge that they do so at their own risk. Webista shall not be held responsible for any data loss that may occur. Users agree to take full responsibility for their use of the website and any resulting consequences.</p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">07</span>
                             <div class="terms-body">
-                                <h3>Refund Policy</h3>
-                                <p>
-                                    Refund requests are evaluated on a case-by-case basis. Completed work,
-                                    consultation fees, and third-party expenses are generally non-refundable.
-                                </p>
+                                <h3>Endorsement</h3>
+                                <p>By using this website, you agree to defend, indemnify, and hold harmless Webista, including its directors, officers, employees, and representatives, against any loss, damage, or cost (including reasonable legal fees) arising from third-party claims related to your use of this website or your shared content.</p>
+                                <p>This indemnification is in addition to any required under the Dispute Policy.</p>
+                                <p>Webista does not claim ownership of any content you provide or share.</p>
+                                <p>If you share your website or related content with Webista for project purposes, all such materials remain your sole property.</p>
+                                <p>Webista will not be held responsible for the content you present on your domain or website.</p>
+                                <p>All your logos, brand names, graphics, design themes, trademarks, text, images, visuals, and other creative elements remain your intellectual property.</p>
+                                <p>Webista does not claim ownership over them in any form.</p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">08</span>
                             <div class="terms-body">
-                                <h3>Confidentiality</h3>
-                                <p>
-                                    We respect the confidentiality of all client information and take reasonable
-                                    measures to protect sensitive business data.
-                                </p>
+                                <h3>Accountability</h3>
+                                <p>Webista shall not be held liable for any damages, including incidental or consequential damages, that may arise due to downtime, unavailability, or deletion of any website from Webista’ servers. The extent of damages shall be limited to the immediate termination of the service in question.</p>
+                                <p>Our expert team works diligently to maintain smooth, bug-free website operations to ensure an optimal browsing experience for all users.</p>
+                                <p>Webista disclaims any and all liability resulting from, but not limited to:</p>
+
+                                <ul>
+                                    <li>Delays or interruptions in website access.</li>
+                                    <li>Data transfer errors or interruptions.</li>
+                                    <li>Unauthorized use or misuse of users’ personal information.</li>
+                                    <li>Errors, omissions, or inaccuracies in any information or service provided.</li>
+                                    <li>Deletion or failure to store email messages.</li>
+                                    <li>Inability to access or use our mail services.</li>
+                                    <li>Losses resulting from the use of Webista’ mail or website services.</li>
+                                    <li>Any loss or liability incurred in connection with processing applications or requests for our services.</li>
+                                </ul>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">09</span>
                             <div class="terms-body">
-                                <h3>Third-Party Services</h3>
-                                <p>
-                                    Our services may integrate third-party tools or platforms. We are not
-                                    responsible for the policies, functionality, or availability of such services.
-                                </p>
+                                <h3>Denial</h3>
+                                <p>Webista shall be the sole arbitrator in determining what constitutes a violation of these Terms and Conditions.</p>
+                                <p>The company reserves the right to refuse, cancel, or suspend services at its sole discretion.</p>
+                                <p>If any provision of this Agreement is deemed invalid, such invalidity shall not affect the remainder of the Agreement.</p>
+                                <p>Webista reserves the right to replace any invalid provision with one that reflects, as closely as possible, the original purpose and intent.</p>
+                                <p>Webista may amend these Terms and Conditions at any time without prior notice.</p>
+                                <p>Users are strongly advised to review this document periodically to stay informed about updates or modifications.</p>
+                                <p>This Agreement supersedes all prior proposals, agreements, and communications between Webista and the user regarding the use of the website.</p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">10</span>
                             <div class="terms-body">
-                                <h3>Limitation of Liability</h3>
-                                <p>
-                                    Vintage Design Lab shall not be liable for any indirect, incidental, or consequential
-                                    damages arising from the use of our website or services.
-                                </p>
+                                <h3>Copyrights and Trademarks</h3>
+                                <p>By providing logos, brand names, graphics, design themes, trademarks, text, images, visuals, or other content to Webista for inclusion in a website or related materials, the customer affirms they have full copyright and/or trademark permissions for such materials.Ownership of these materials remains with the customer.</p>
+                                <p>Any creative work, images, or content designed by Webista on behalf of a customer remain the property of Webista and/or its suppliers. Customers may request written permission from Webista to use such materials for other purposes, and approval will be granted at the company’s discretion. All permissions must be obtained in writing prior to use.</p>
+                                <p>Users agree to indemnify and hold Webista harmless from any claims resulting from the user’s failure to obtain appropriate copyright or trademark permissions for submitted materials.</p>
+
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">11</span>
                             <div class="terms-body">
-                                <h3>Website Availability</h3>
+                                <h3>Predominant Cognizance</h3>
+                                <p>This document represents the complete and final agreement between Webista and its users regarding the use of this website. It supersedes all prior oral or written communications, proposals, or understandings related to its subject matter.</p>
+                                <p>For further information or inquiries regarding these Terms and Conditions, please contact us at:</p>
+
                                 <p>
-                                    We strive to maintain uninterrupted website access; however, we do not
-                                    guarantee continuous availability or error-free operation.
+                                    <span class="has-icon has-icon-telephone"><a href="tel:+447988584923">+44 7988584923</a></span>
+                                </p>
+
+                                <p><span class="has-icon has-icon-email"><a href="mailto:info@webistasolutions.co.uk"><span>info@webistasolutions.co.uk</span></a></span></p>
+                                <p>
+                                    Webista Solutions, Registered in United Kingdom
+                                    <br>Registered
+                                    Office: 167-169 Great Portland Street Fifth Floor, London, England, W1W 5PF
                                 </p>
                             </div>
                         </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">12</span>
-                            <div class="terms-body">
-                                <h3>Prohibited Activities</h3>
-                                <p>
-                                    Users may not misuse our website, attempt unauthorized access, distribute
-                                    malicious software, or engage in activities that disrupt our services.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">13</span>
-                            <div class="terms-body">
-                                <h3>Revisions & Changes</h3>
-                                <p>
-                                    Project revisions are limited to the scope defined in the agreement.
-                                    Additional requests may incur extra charges.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">14</span>
-                            <div class="terms-body">
-                                <h3>Termination</h3>
-                                <p>
-                                    We reserve the right to terminate access to our services if users violate
-                                    these Terms & Conditions.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">15</span>
-                            <div class="terms-body">
-                                <h3>Data Security</h3>
-                                <p>
-                                    While we implement reasonable security measures, no online platform can
-                                    guarantee absolute protection against unauthorized access.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">16</span>
-                            <div class="terms-body">
-                                <h3>External Links</h3>
-                                <p>
-                                    Our website may contain links to third-party websites. We are not responsible
-                                    for their content or privacy practices.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">17</span>
-                            <div class="terms-body">
-                                <h3>Force Majeure</h3>
-                                <p>
-                                    We are not liable for delays or failures caused by circumstances beyond our
-                                    reasonable control, including natural disasters, technical failures, or legal restrictions.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">18</span>
-                            <div class="terms-body">
-                                <h3>Governing Law</h3>
-                                <p>
-                                    These Terms & Conditions shall be governed by and interpreted in accordance
-                                    with the applicable laws of your jurisdiction.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">19</span>
-                            <div class="terms-body">
-                                <h3>Changes to Terms</h3>
-                                <p>
-                                    We reserve the right to update these Terms & Conditions at any time.
-                                    Continued use of the website constitutes acceptance of any changes.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">20</span>
-                            <div class="terms-body">
-                                <h3>Contact Information</h3>
-                                <p>
-                                    If you have any questions regarding these Terms & Conditions, please contact
-                                    us through our official website or support channels.
-                                </p>
-                            </div>
-                        </li>
-
                     </ul>
 
                 </div>

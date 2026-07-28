@@ -8,7 +8,7 @@
                 <div class="col-lg-12">
                     <div class="banner-content-inner">
                         <h1 class="banner-title">Privacy Policy</h1>
-                        <p class="banner-desc">At Vintage Design Lab, your privacy matters to us. This Privacy Policy explains how we collect, use, store, and protect your personal information when you visit our website or use our services. By using our website, you consent to the practices described below.</p>
+                        <p class="banner-desc">Webista Solutions values and respects the privacy of its online users. Maintaining your confidentiality and safeguarding your personal information is a top priority. This Privacy Policy outlines Webista Solutions’ commitment to protecting user information and the measures taken to ensure complete security and confidentiality at all times.</p>
                     </div>
                 </div>
             </div>
@@ -30,240 +30,113 @@
                         <li class="terms-item">
                             <span class="terms-num">01</span>
                             <div class="terms-body">
-                                <h3>Information We Collect</h3>
-                                <p>
-                                    We may collect personal details such as your name, email address,
-                                    phone number, and company information when you contact us, fill out
-                                    a form, or subscribe to our services.
-                                </p>
+                                <h3>Motive</h3>
+                                <p>The purpose of this Privacy Policy is to explain why Webista Solutions collects and stores information from users and customers, the types of data collected, and the limited scenarios in which this information may be shared with third parties. It also clarifies how the collected data is used to improve user experience and service quality.<br><br></p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">02</span>
                             <div class="terms-body">
-                                <h3>How We Use Your Information</h3>
-                                <p>
-                                    Collected data is used to respond to inquiries, deliver our services,
-                                    improve website performance, and send relevant updates about our
-                                    products and offerings.
-                                </p>
+                                <h3>Gathering Exclusive Particulars</h3>
+                                <p>Webista Solutions collects specific types of information from its users and customers for various purposes. The details of the data collected are outlined below:<br><br></p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">03</span>
                             <div class="terms-body">
-                                <h3>Cookies & Tracking Technologies</h3>
-                                <p>
-                                    Our website uses cookies and similar tracking technologies to enhance
-                                    user experience, analyze traffic, and remember your preferences during
-                                    future visits.
-                                </p>
+                                <h3>Mainstream Queries and Remarks</h3>
+                                <ul>
+                                    <li>Name</li>
+                                    <li>Email</li>
+                                    <li>Phone/Cell Number</li>
+                                    <li>Address</li>
+                                    <li>City</li>
+                                    <li>Country<br><br></li>
+                                </ul>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">04</span>
                             <div class="terms-body">
-                                <h3>Data Sharing & Disclosure</h3>
-                                <p>
-                                    We do not sell your personal information. Data may be shared with
-                                    trusted third-party partners only when necessary to provide our
-                                    services or comply with legal obligations.
-                                </p>
+                                <h3>Business Associates Vendors</h3>
+                                <ul>
+                                    <li>Company/Organization Information</li>
+                                    <li>Emergency/Support Contact Information<br><br></li>
+                                </ul>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">05</span>
                             <div class="terms-body">
-                                <h3>Third-Party Services</h3>
-                                <p>
-                                    Our website may integrate third-party tools such as analytics or
-                                    payment gateways. These providers have their own privacy policies
-                                    governing the use of your data.
-                                </p>
+                                <h3>Job Hunters</h3>
+                                <ul>
+                                    <li>Unique Identification Information</li>
+                                    <li>Educational/Academic Background</li>
+                                    <li>Employment/Work History<br><br></li>
+                                </ul>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">06</span>
                             <div class="terms-body">
-                                <h3>Data Security</h3>
-                                <p>
-                                    We implement industry-standard security measures to protect your
-                                    information from unauthorized access, alteration, disclosure, or
-                                    destruction.
-                                </p>
+                                <h3>Use of Collected Information</h3>
+                                <p>As stated above, the purpose of this Privacy Policy is to clarify how Webista Solutions collects and utilizes information. The data collected from users, customers, vendors, business associates, and job applicants is used to improve website performance, communication, and overall experience.</p>
+                                <p>Our design, development, and quality assurance teams regularly monitor and maintain the site’s interface and performance. For this reason, users and stakeholders may occasionally receive updates or notifications related to website maintenance, technological improvements, or performance enhancements.</p>
+                                <p>Webista Solutions may share limited data with trusted associates to maintain the site’s performance. All such sharing is conducted securely and only when necessary.</p>
+                                <p>Information collected from job applicants is used exclusively to assess their qualifications, experience, and eligibility for potential employment at Webista Solutions. Such information may be shared internally with relevant departments or managers, always ensuring strict confidentiality and privacy throughout the recruitment process.<br><br></p>
+
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">07</span>
                             <div class="terms-body">
-                                <h3>Data Retention</h3>
-                                <p>
-                                    We retain personal information only for as long as necessary to
-                                    fulfill the purposes outlined in this policy or as required by
-                                    applicable law.
-                                </p>
+                                <h3>Third-Party Sharing</h3>
+                                <p>Webista Solutions places great emphasis on protecting user information and only shares it with third parties when necessary to:</p>
+                                <ul>
+                                    <li>Enhance user experience on the website</li>
+                                    <li>Fulfill promotional or communication needs</li>
+                                    <li>Maintain efficient communication with customers and business associates<br><br></li>
+                                </ul>
+                                <p>Any data shared with third parties is done so under formal contractual agreements between Webista Solutions and those entities. Third parties are strictly prohibited from disclosing, sharing, or using the provided data beyond the agreed purpose.<br><br></p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">08</span>
                             <div class="terms-body">
-                                <h3>Your Rights & Choices</h3>
-                                <p>
-                                    You have the right to access, update, correct, or request deletion
-                                    of your personal data at any time by contacting our support team.
-                                </p>
+                                <h3>Security of Exclusive Information</h3>
+                                <p>Webista Solutions has implemented robust security measures to ensure the complete protection and confidentiality of all gathered data. Maintaining user privacy is of utmost importance, and our website is safeguarded against any unauthorized access or interruptions.</p>
+                                <p>The site is built on a secure HTML5-based eCommerce infrastructure and protected with the latest Secure Sockets Layer (SSL) certification. This technology encrypts all submitted data, ensuring the safe and secure storage of user, customer, vendor, and business associate information.<br><br></p>
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">09</span>
                             <div class="terms-body">
-                                <h3>Marketing Communications</h3>
-                                <p>
-                                    With your consent, we may send promotional emails or updates. You
-                                    can opt out of these communications at any time using the
-                                    unsubscribe link provided.
-                                </p>
+                                <h3>The Use of Cookies</h3>
+                                <p>Webista Solutions uses cookies to gather additional information that enhances user experience. These may include details such as user demographics, browsing behavior, website interactions, and preferences regarding the overall look and feel of the website.</p>
+                                <p>Cookies are alphanumeric identifiers stored on the user’s computer or device through their web browser. They help recognize browser types and remember user interactions from prior visits, enabling a smoother browsing experience.</p>
+                                <p>Users can manage cookie preferences through their browser settings, including enabling, disabling, or receiving alerts for new cookies. However, Webista Solutions recommends enabling cookies for optimal website functionality, as some features may depend on them.</p>
+                                <p>By allowing cookies, users ensure full access to all interactive and enhanced features offered on the Webista Solutions website.<br><br></p>
+
                             </div>
                         </li>
 
                         <li class="terms-item">
                             <span class="terms-num">10</span>
                             <div class="terms-body">
-                                <h3>Children's Privacy</h3>
-                                <p>
-                                    Our services are not directed at children under the age of 13, and
-                                    we do not knowingly collect personal information from children.
-                                </p>
+                                <h3>Contact Information</h3>
+                                <p>For any questions, concerns, or inquiries related to this Privacy Policy, please contact us at:</p>
+                                <p><span class="has-icon has-icon-telephone"><a href="tel:+447988584923">+44 7988584923</a></span></p>
+                                <p><span class="has-icon has-icon-email"><a href="mailto:info@webistasolution.co.uk"><span>info@webistasolution.co.uk</span></a></span></p>
                             </div>
                         </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">11</span>
-                            <div class="terms-body">
-                                <h3>External Links</h3>
-                                <p>
-                                    Our website may contain links to external sites. We are not
-                                    responsible for the privacy practices or content of those third-party
-                                    websites.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">12</span>
-                            <div class="terms-body">
-                                <h3>International Data Transfers</h3>
-                                <p>
-                                    Your information may be processed or stored in countries other than
-                                    your own. We take steps to ensure adequate protection wherever data
-                                    is transferred.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">13</span>
-                            <div class="terms-body">
-                                <h3>Data Breach Notification</h3>
-                                <p>
-                                    In the unlikely event of a data breach affecting your personal
-                                    information, we will notify affected users promptly in accordance
-                                    with applicable laws.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">14</span>
-                            <div class="terms-body">
-                                <h3>Consent</h3>
-                                <p>
-                                    By using our website and submitting your information, you consent
-                                    to the collection and use of your data as described in this Privacy
-                                    Policy.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">15</span>
-                            <div class="terms-body">
-                                <h3>Data Accuracy</h3>
-                                <p>
-                                    We rely on the accuracy of information provided by users. Please
-                                    ensure your details are correct and up to date whenever submitting
-                                    data to us.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">16</span>
-                            <div class="terms-body">
-                                <h3>Employee Access</h3>
-                                <p>
-                                    Access to personal data is restricted to authorized personnel who
-                                    require it to perform their job responsibilities and deliver our
-                                    services.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">17</span>
-                            <div class="terms-body">
-                                <h3>Legal Compliance</h3>
-                                <p>
-                                    We may disclose your information when required by law, court order,
-                                    or governmental regulation, or to protect our legal rights.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">18</span>
-                            <div class="terms-body">
-                                <h3>Policy Updates</h3>
-                                <p>
-                                    We may update this Privacy Policy periodically. Any changes will be
-                                    posted on this page, and continued use of our website constitutes
-                                    acceptance of the revised policy.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">19</span>
-                            <div class="terms-body">
-                                <h3>Governing Law</h3>
-                                <p>
-                                    This Privacy Policy shall be governed by and interpreted in
-                                    accordance with the applicable data protection laws of your
-                                    jurisdiction.
-                                </p>
-                            </div>
-                        </li>
-
-                        <li class="terms-item">
-                            <span class="terms-num">20</span>
-                            <div class="terms-body">
-                                <h3>Contact Us</h3>
-                                <p>
-                                    If you have any questions or concerns about this Privacy Policy or
-                                    how your data is handled, please reach out through our official
-                                    website or support channels.
-                                </p>
-                            </div>
-                        </li>
-
                     </ul>
 
                 </div>

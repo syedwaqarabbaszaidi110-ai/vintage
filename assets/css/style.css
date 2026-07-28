@@ -2123,3 +2123,8 @@ button.hover-btn:hover {
 .contact-box li:hover p {
   color: #fff;
 }
+.terms-body ul li {
+  list-style: auto;
+  margin-left: 40px;
+  padding-bottom: 12px;
+}
