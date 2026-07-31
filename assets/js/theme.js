@@ -841,8 +841,34 @@ const hyperSection = document.querySelector(".hyper-contaier");
 const lastCardBaseZ = -(CONFIG.itemCount - 1) * CONFIG.zGap;
 const hyperMaxScroll = Math.ceil((Math.abs(lastCardBaseZ) + 600) / CONFIG.camSpeed);
 
+// Section must be at least this % visible in the viewport before it is
+// allowed to take over the scroll (mouse/wheel/touch).
+const HYPER_VISIBILITY_THRESHOLD = 0.9;
+let isHyperActive = false;
+
 if (hyperSection) {
+    const hyperObserver = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                isHyperActive = entry.intersectionRatio >= HYPER_VISIBILITY_THRESHOLD;
+
+                // Section scrolled below the visibility threshold (either
+                // not reached yet, or scrolled past) -> release control
+                // back to the normal page scroll immediately.
+                if (!isHyperActive) {
+                    state.targetSpeed = 0;
+                    lenis.start();
+                }
+            });
+        },
+        {
+            threshold: Array.from({ length: 101 }, (_, i) => i / 100),
+        }
+    );
+    hyperObserver.observe(hyperSection);
+
     hyperSection.addEventListener("mouseenter", () => {
+        if (!isHyperActive) return;
         lenis.stop();
     });
 
@@ -855,6 +881,8 @@ if (hyperSection) {
     hyperSection.addEventListener(
         "wheel",
         (e) => {
+            if (!isHyperActive) return; // not 90% visible yet -> let the page scroll normally
+
             const goingDown = e.deltaY > 0;
             const goingUp = e.deltaY < 0;
             const atEnd = state.targetScroll >= hyperMaxScroll;
@@ -887,6 +915,7 @@ if (hyperSection) {
     hyperSection.addEventListener(
         "touchstart",
         (e) => {
+            if (!isHyperActive) return;
             lenis.stop();
             touchStartY = e.touches[0].clientY;
         },
@@ -895,7 +924,7 @@ if (hyperSection) {
     hyperSection.addEventListener(
         "touchmove",
         (e) => {
-            if (touchStartY === null) return;
+            if (!isHyperActive || touchStartY === null) return;
             const currentY = e.touches[0].clientY;
             const deltaY = touchStartY - currentY;
 
