@@ -60,7 +60,7 @@ include 'header.php';
                         </div>
                         <div class="name">
                             <h4 class="web-title">John Smith</h4>
-                            <span class="desinatipn">CEO Lorem Ipsum</span>
+                            <span class="desinatipn">CEO </span>
                         </div>
                     </div>
                 </div>
@@ -82,7 +82,7 @@ include 'header.php';
                         </div>
                         <div class="name">
                             <h4 class="web-title">John Smith</h4>
-                            <span class="desinatipn">CEO Lorem Ipsum</span>
+                            <span class="desinatipn">CEO </span>
                         </div>
                     </div>
                 </div>
@@ -104,7 +104,7 @@ include 'header.php';
                         </div>
                         <div class="name">
                             <h4 class="web-title">John Smith</h4>
-                            <span class="desinatipn">CEO Lorem Ipsum</span>
+                            <span class="desinatipn">CEO </span>
                         </div>
                     </div>
                 </div>
@@ -126,7 +126,7 @@ include 'header.php';
                         </div>
                         <div class="name">
                             <h4 class="web-title">John Smith</h4>
-                            <span class="desinatipn">CEO Lorem Ipsum</span>
+                            <span class="desinatipn">CEO </span>
                         </div>
                     </div>
                 </div>
@@ -148,7 +148,7 @@ include 'header.php';
                         </div>
                         <div class="name">
                             <h4 class="web-title">John Smith</h4>
-                            <span class="desinatipn">CEO Lorem Ipsum</span>
+                            <span class="desinatipn">CEO </span>
                         </div>
                     </div>
                 </div>

@@ -62,735 +62,2087 @@ $faqs = [
 
 <section class="pricing spacing-150">
     <div class="container">
-        <div class="row cust-gap">
+        <div class="row">
             <div class="col-lg-12">
                 <div class="pricing-head text-center">
-                    <h2 class="web-title">Our Affordable Pricing</h2>
+                    <h2 class="web-title  justify-content-center">Our Affordable Pricing</h2>
                     <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
                 </div>
             </div>
         </div>
 
-        <div class="row cust-gap">
+        <div class="row">
             <div class="col-lg-12">
                 <div class="portfolio-btns">
-                    <ul class="nav nav-tabs" id="myTab" role="tablist">
+                    <!-- Tabs Navigation -->
+                    <ul class="packages-tabs nav nav-tabs" id="packageTab" role="tablist">
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link active" id="logo-tab" data-bs-toggle="tab" data-bs-target="#logo" type="button" role="tab" aria-controls="logo" aria-selected="true">Logo</button>
+                            <button class="nav-link active" id="logo-tab" data-bs-toggle="tab" data-bs-target="#logo-packages" type="button" role="tab">Logo Design</button>
                         </li>
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="one-tab" data-bs-toggle="tab" data-bs-target="#one" type="button" role="tab" aria-controls="one" aria-selected="false">Web Design</button>
+                            <button class="nav-link" id="web-tab" data-bs-toggle="tab" data-bs-target="#web-packages" type="button" role="tab">Web Design</button>
                         </li>
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="two-tab" data-bs-toggle="tab" data-bs-target="#two" type="button" role="tab" aria-controls="two" aria-selected="false">E-Commerce</button>
+                            <button class="nav-link" id="ecom-tab" data-bs-toggle="tab" data-bs-target="#ecom-packages" type="button" role="tab">Ecommerce</button>
                         </li>
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="branding-tab" data-bs-toggle="tab" data-bs-target="#branding" type="button" role="tab" aria-controls="branding" aria-selected="false">Branding</button>
+                            <button class="nav-link" id="branding-tab" data-bs-toggle="tab" data-bs-target="#branding-packages" type="button" role="tab">Branding</button>
                         </li>
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="seo-tab" data-bs-toggle="tab" data-bs-target="#seo" type="button" role="tab" aria-controls="seo" aria-selected="false">SEO</button>
+                            <button class="nav-link" id="seo-tab" data-bs-toggle="tab" data-bs-target="#seo-packages" type="button" role="tab">SEO</button>
                         </li>
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="video-tab" data-bs-toggle="tab" data-bs-target="#video" type="button" role="tab" aria-controls="video" aria-selected="false">Video Animation</button>
+                            <button class="nav-link" id="video-tab" data-bs-toggle="tab" data-bs-target="#video-packages" type="button" role="tab">Video Animation</button>
                         </li>
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="content-tab" data-bs-toggle="tab" data-bs-target="#content" type="button" role="tab" aria-controls="content" aria-selected="false">Content Writing</button>
+                            <button class="nav-link" id="combo-tab" data-bs-toggle="tab" data-bs-target="#combo-packages" type="button" role="tab">Combo Packages</button>
                         </li>
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="marketing-tab" data-bs-toggle="tab" data-bs-target="#marketing" type="button" role="tab" aria-controls="marketing" aria-selected="false">Marketing</button>
+                            <button class="nav-link" id="content-tab" data-bs-toggle="tab" data-bs-target="#content-packages" type="button" role="tab">Content Writing</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="social-tab" data-bs-toggle="tab" data-bs-target="#social-packages" type="button" role="tab">Social Media</button>
                         </li>
                     </ul>
                 </div>
             </div>
         </div>
 
-        <div class="row cust-gap">
+        <div class="row">
+            <!-- RIGHT COLUMN: TABS + SWIPER SLIDERS -->
             <div class="col-lg-12">
-                <div class="tab-content port-items-main" id="myTabContent">
-                    <!-- ===== LOGO (matches reference screenshot) ===== -->
-                    <div class="tab-pane fade show active" id="logo" role="tabpanel" aria-labelledby="logo-tab">
-                        <div class="row cust-gap">
+                <div class="tab-content" id="packageTabContent">
+                    <!-- ========== TAB 1: LOGO DESIGN (10 slides) ========== -->
+                    <div class="tab-pane fade show active" id="logo-packages" role="tabpanel">
+                        <div class="pricing-swiper swiper">
 
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item is-featured">
-                                    <div class="package-header">
-                                        <span>Bronze Logo</span>
-                                        <div class="pricing">
-                                            <h5>£ 25</h5>
+                            <div class="swiper-wrapper">
+                                <!-- Bronze -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Bronze</span>
+                                            <div class="pricing">
+                                                <h5>£25</h5>
+                                                <span>£50</span>
+                                            </div>
+                                            <p class="white">Add on: £50 for 24 Hours Rush Delivery</p>
                                         </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>3 Logo Concepts</li>
+                                                <li>3 Revisions</li>
+                                                <li>By 2 Dedicated Designers</li>
+                                                <li>24 - 48 Hours Turn Around Time</li>
+                                                <li>Final Files Format (PNG, JPG)</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                        </ul>
+                                </div>
+                                <!-- Silver -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Silver</span>
+                                            <div class="pricing">
+                                                <h5>£65</h5>
+                                                <span>£130</span>
+                                            </div>
+                                            <p class="white">Add on: £50 for 24 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>5 Logo Concepts</li>
+                                                <li>5 Revisions</li>
+                                                <li>By 4 Dedicated Designers</li>
+                                                <li>Business Card Design</li>
+                                                <li>Fav Icon</li>
+                                                <li>24 - 48 Hours Turn Around Time</li>
+                                                <li>All Final Files Format (AI, PSD, EPS, PNG, GIF, JPG, PDF)</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                </div>
+                                <!-- Gold -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Gold</span>
+                                            <div class="pricing">
+                                                <h5>£125</h5>
+                                                <span>£250</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>UNLIMITED Logo Design Concepts</li>
+                                                <li>By 4 Industry Based Designers</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>FREE MS Electronic Letterhead</li>
+                                                <li>FREE Custom Stationery Design (Letterhead, Business Card, Envelope)</li>
+                                                <li>All Final Files Format (AI, PSD, EPS, PNG, GIF, JPG, PDF)</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Platinum -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Platinum</span>
+                                            <div class="pricing">
+                                                <h5>£175</h5>
+                                                <span>£350</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>UNLIMITED Logo Design Concepts</li>
+                                                <li>By 5 Award Winning Designers</li>
+                                                <li>Free Icon Design</li>
+                                                <li>FREE Custom Stationery Design (Letterhead, Business Card, Envelope, Invoice)</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>All Final Files Format (AI, PSD, EPS, PNG, GIF, JPG, PDF)</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Diamond -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Diamond</span>
+                                            <div class="pricing">
+                                                <h5>£245</h5>
+                                                <span>£490</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Logo Concepts</li>
+                                                <li>Unlimited Revisions</li>
+                                                <li>By 2 Dedicated Team Of Designers</li>
+                                                <li>Social Media Design (Facebook, LinkedIn, Twitter)</li>
+                                                <li>2 No's Flyer or Bi-Fold Brochures</li>
+                                                <li>All Final Files Format (AI, PSD, EPS, PNG, GIF, JPG, PDF)</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Infinite -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Infinite</span>
+                                            <div class="pricing">
+                                                <h5>£495</h5>
+                                                <span>£990</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Logo Concepts</li>
+                                                <li>Unlimited Revisions</li>
+                                                <li>By 2 Dedicated Team Of Designers</li>
+                                                <li>3 Page Custom Website</li>
+                                                <li>Social Media Integration</li>
+                                                <li>Google Map Integration</li>
+                                                <li>All Final Files Format (AI, PSD, EPS, PNG, GIF, JPG, PDF)</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Basic Illustrative -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Basic</span>
+                                            <div class="pricing">
+                                                <h5>£255</h5>
+                                                <span>£210</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>3 Custom Logo Design Concepts</li>
+                                                <li>By 2 Designers</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>48 Hours Turn Around Time</li>
+                                                <li>All Final Files Format (AI, PSD, EPS, PNG, GIF, JPG, PDF)</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Startup Illustrative -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Startup</span>
+                                            <div class="pricing">
+                                                <h5>£355</h5>
+                                                <span>£710</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>4 Custom Logo Design Concepts</li>
+                                                <li>By 3 Designers</li>
+                                                <li>48 Hours Turn Around Time</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>All Final Files Format (AI, PSD, EPS, PNG, GIF, JPG, PDF)</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Gold Illustrative -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Gold</span>
+                                            <div class="pricing">
+                                                <h5>£555</h5>
+                                                <span>£1110</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>UNLIMITED Logo Design Concepts</li>
+                                                <li>By 4 Designers</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>48 Hours Turn Around Time</li>
+                                                <li>All Final Files Format (AI, PSD, EPS, PNG, GIF, JPG, PDF)</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- 3D Logo -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>3D</span>
+                                            <div class="pricing">
+                                                <h5>£555</h5>
+                                                <span>£1110</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>3 Unique 3D Logo Concepts</li>
+                                                <li>Light Effects and VFX</li>
+                                                <li>Fully Rendered</li>
+                                                <li>Multiple 3D Angles</li>
+                                                <li>By 3 Award Winning Designers</li>
+                                                <li>48 Hours Turn Around Time</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>All Final Files Format (AI, PSD, EPS, PNG, GIF, JPG, PDF)</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
                                 </div>
                             </div>
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header">
-                                        <span>Bronze Logo</span>
-                                        <div class="pricing">
-                                            <h5>£ 25</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header">
-                                        <span>Bronze Logo</span>
-                                        <div class="pricing">
-                                            <h5>£ 25</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                            <li>Consectetur adipiscing elit, sed do</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
-
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
                         </div>
                     </div>
 
-                    <!-- ===== WEB DESIGN (your real content) ===== -->
-                    <div class="tab-pane fade" id="one" role="tabpanel" aria-labelledby="one-tab">
-                        <div class="row cust-gap">
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item is-featured">
-                                    <div class="package-header">
-                                        <span>Startup Website</span>
-                                        <div class="pricing">
-                                            <h5>£699</h5>
+                    <!-- ========== TAB 2: WEB DESIGN (7 slides) ========== -->
+                    <div class="tab-pane fade" id="web-packages" role="tabpanel">
+                        <div class="pricing-swiper swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Startup Website Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Startup</span>
+                                            <div class="pricing">
+                                                <h5>£249</h5>
+                                                <span>£400</span>
+                                            </div>
+                                            <p class="white">Add on: £30 for 24 – 48 Hours Rush Delivery</p>
                                         </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>5 Stock Photos</li>
+                                                <li>5 Page Website</li>
+                                                <li>3 Banner Design</li>
+                                                <li>1 jQuery Slider Banner</li>
+                                                <li>FREE Google Friendly Sitemap</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>48 to 72 hours TAT</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>YouTube Page Design</li>
+                                                <li>Mobile Responsive will be Additional £99*</li>
+                                                <li>CMS will be Additional £149*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>5 Pages Website</li>
-                                            <li>3 Banner Design</li>
-                                            <li>Mobile Responsive</li>
-                                            <li>5 Stock Photos</li>
-                                            <li>1 jQuery Slider Banner</li>
-                                            <li>FREE Google Friendly Sitemap</li>
-                                            <li>48 to 72 hours TAT</li>
-                                            <li>100% Satisfaction Guarantee</li>
-                                            <li>100% Unique Design Guarantee</li>
-                                            <li>100% Money Back Guarantee *</li>
-                                        </ul>
+                                </div>
+                                <!-- Professional Website Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Professional</span>
+                                            <div class="pricing">
+                                                <h5>£599</h5>
+                                                <span>£1199</span>
+                                            </div>
+                                            <p class="white">Add on: £60 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>10 Unique Pages Website</li>
+                                                <li>CMS / Admin Panel Support</li>
+                                                <li>8 Stock images</li>
+                                                <li>5 Banner Designs</li>
+                                                <li>1 jQuery Slider Banner</li>
+                                                <li>FREE Google Friendly Sitemap</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>48 to 72 hours TAT</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>Youtube Channel Setup</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee *</li>
+                                                <li>Mobile Responsive will be Additional $99*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                </div>
+                                <!-- Elite Website Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Elite</span>
+                                            <div class="pricing">
+                                                <h5>£999</h5>
+                                                <span>£1999</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Upto 15 Unique Pages Website</li>
+                                                <li>Conceptual and Dynamic Website</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>Online Reservation/Appointment Tool (Optional)</li>
+                                                <li>Online Payment Integration (Optional)</li>
+                                                <li>Custom Forms</li>
+                                                <li>Lead Capturing Forms (Optional)</li>
+                                                <li>Striking Hover Effects</li>
+                                                <li>Newsletter Subscription (Optional)</li>
+                                                <li>Newsfeed Integration</li>
+                                                <li>Social Media Integration</li>
+                                                <li>Search Engine Submission</li>
+                                                <li>5 Stock Photos</li>
+                                                <li>3 Unique Banner Design</li>
+                                                <li>1 jQuery Slider Banner</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>48 to 72 hours TAT</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>Youtube Channel Setup</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee *</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Silver Website Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Silver</span>
+                                            <div class="pricing">
+                                                <h5>£1599</h5>
+                                                <span>£3199</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>15 to 20 Pages Website</li>
+                                                <li>Custom Made, Interactive, Dynamic & High End Design</li>
+                                                <li>Custom WP (or) Custom PHP Development</li>
+                                                <li>1 jQuery Slider Banner</li>
+                                                <li>Up to 10 Custom Made Banner Designs</li>
+                                                <li>10 Stock Images</li>
+                                                <li>Unlimited Revisions</li>
+                                                <li>Special Hoover Effects</li>
+                                                <li>Content Management System (CMS)</li>
+                                                <li>Online Appointment/Scheduling/Online Ordering Integration (Optional)</li>
+                                                <li>Online Payment Integration (Optional)</li>
+                                                <li>Multi Lingual (Optional)</li>
+                                                <li>Custom Dynamic Forms (Optional)</li>
+                                                <li>Signup Area (For Newsletters, Offers etc.)</li>
+                                                <li>Search Bar</li>
+                                                <li>Live Feeds of Social Networks integration (Optional)</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>FREE 5 Years Domain Name</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>Search Engine Submission</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>Industry Specified Team of Expert Designers and Developers</li>
+                                                <li>Dedicated Account Manager</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>Youtube Channel Setup</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee *</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Business Website Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Business</span>
+                                            <div class="pricing">
+                                                <h5>£2499</h5>
+                                                <span>£4999</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>15 to 20 Pages Website</li>
+                                                <li>Custom Made, Interactive, Dynamic & High End Design</li>
+                                                <li>Custom WP (or) Custom PHP Development</li>
+                                                <li>1 jQuery Slider Banner</li>
+                                                <li>Up to 10 Custom Made Banner Designs</li>
+                                                <li>10 Stock Images</li>
+                                                <li>Unlimited Revisions</li>
+                                                <li>Special Hoover Effects</li>
+                                                <li>Content Management System (CMS)</li>
+                                                <li>Online Appointment/Scheduling/Online Ordering Integration (Optional)</li>
+                                                <li>Online Payment Integration (Optional)</li>
+                                                <li>Multi Lingual (Optional)</li>
+                                                <li>Custom Dynamic Forms (Optional)</li>
+                                                <li>Signup Area (For Newsletters, Offers etc.)</li>
+                                                <li>Search Bar</li>
+                                                <li>Live Feeds of Social Networks integration (Optional)</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>15 Seconds 2D Explainer Video</li>
+                                                <li>Voice - Over & Sound Effects</li>
+                                                <li>Professional Script Writing</li>
+                                                <li>Storyboard</li>
+                                                <li>SEO Meta Tags</li>
+                                                <li>FREE 5 Years Domain Name</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>Search Engine Submission</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>Industry Specified Team of Expert Designers and Developers</li>
+                                                <li>Dedicated Account Manager</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee *</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Automated-Interactive Conferencing Portal -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Automated-Interactive</span>
+                                            <div class="pricing">
+                                                <h5>£4999</h5>
+                                                <span>£9999</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Pages Website</li>
+                                                <li>Custom Content Management System (CMS)</li>
+                                                <li>Unique Pages and UI Design</li>
+                                                <li>Complete Custom Development</li>
+                                                <li>Process Automation Tools</li>
+                                                <li>Newsfeed Integration</li>
+                                                <li>Social Media Plugins Integration</li>
+                                                <li>Upto 40 Stock images</li>
+                                                <li>10 Unique Banner Designs</li>
+                                                <li>JQuery Slider</li>
+                                                <li>Search Engine Submission</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>FREE 5 Years Hosting</li>
+                                                <li>Custom Email Addresses</li>
+                                                <li>Social Media Page Designs (Facebook, Twitter, Instagram)</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>Money Back Guarantee</li>
+                                                <li><strong>Key features</strong></li>
+                                                <li>Automated Course Creation</li>
+                                                <li>Video Conferencing</li>
+                                                <li>Skills/Certification Tracking</li>
+                                                <li>Mobile Learning</li>
+                                                <li>Asynchronous Learning</li>
+                                                <li>CRM Features</li>
+                                                <li>Gamification</li>
+                                                <li>Social Learning/Message Boards</li>
+                                                <li>Motivational Triggers</li>
+                                                <li>Forums And Webinars</li>
+                                                <li>E-commerce And Subscriptions</li>
+                                                <li>Online Course Booking</li>
+                                                <li>Excellent Reporting</li>
+                                                <li>Invoicing Integration</li>
+                                                <li>Financial Integrations</li>
+                                                <li>Student Information management</li>
+                                                <li>Automated communications</li>
+                                                <li>Learning Management System</li>
+                                                <li>Quick And Easy Course Scheduling</li>
+                                                <li>Reporting And Data Analysis</li>
+                                                <li>Assessment Management & Live Feedback</li>
+                                                <li>Gradebooks</li>
+                                                <li>Quick User Integration</li>
+                                                <li>Easy Payment Methods</li>
+                                                <li>Online Communities & Social Engagement</li>
+                                                <li>Curation of Resources And Adding Own Resources</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Custom CRM Portal Website -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Custom CRM</span>
+                                            <div class="pricing">
+                                                <h5>£6999</h5>
+                                                <span>£13999</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Page Website</li>
+                                                <li>Unique Pages and UI Design</li>
+                                                <li>Complete Custom Development</li>
+                                                <li>Newsfeed Integration</li>
+                                                <li>CRM (Customer Relation Management System)</li>
+                                                <li>Performance and analytics</li>
+                                                <li>Customization of Personal Details</li>
+                                                <li>Process management</li>
+                                                <li>Sales Automation</li>
+                                                <li>Team Collaboration</li>
+                                                <li>Marketing Automation</li>
+                                                <li>Security</li>
+                                                <li>Integrations</li>
+                                                <li>Sales Reports</li>
+                                                <li>Trend Analytics</li>
+                                                <li>Forecasting</li>
+                                                <li>Territory Management</li>
+                                                <li>Account Management</li>
+                                                <li>Event Integration</li>
+                                                <li>Advanced Data Security</li>
+                                                <li>Opportunity Management</li>
+                                                <li>Sales Forecasting</li>
+                                                <li>Quotes</li>
+                                                <li>Contracts</li>
+                                                <li>Document Library</li>
+                                                <li>Case Management</li>
+                                                <li>Analytics and Dashboards</li>
+                                                <li>Lead Management</li>
+                                                <li>Resource Management</li>
+                                                <li>Analytics</li>
+                                                <li>Web Intelligence</li>
+                                                <li>Automated Emails, Invoices & Estimates</li>
+                                                <li>Automated Split invoicing</li>
+                                                <li>Automated Combine invoices</li>
+                                                <li>Invoice templates</li>
+                                                <li>Financial Reports</li>
+                                                <li>Generate automated sales reports</li>
+                                                <li>Core Features</li>
+                                                <li>Reporting</li>
+                                                <li>Accounting</li>
+                                                <li>Tracking and Visibility</li>
+                                                <li>Centralized Modules</li>
+                                                <li>Human Resources Management</li>
+                                                <li>Business Process Management</li>
+                                                <li>Enterprise Analytics</li>
+                                                <li>Business Intelligence</li>
+                                                <li>Centralized Modules</li>
+                                                <li>Accounting</li>
+                                                <li>Distribution</li>
+                                                <li>Business Intelligence</li>
+                                                <li>Insights</li>
+                                                <li>Standardization</li>
+                                                <li>Procurement</li>
+                                                <li>Reporting and Analytics</li>
+                                                <li>Projection</li>
+                                                <li>Enterprise-wide integration</li>
+                                                <li>Real-Time Operations</li>
+                                                <li>Problem definition</li>
+                                                <li>Description of the program’s objectives and scope</li>
+                                                <li>Assumptions</li>
+                                                <li>Implementation costs</li>
+                                                <li>Implementation schedule</li>
+                                                <li>Development and operational risks</li>
+                                                <li>Projected benefits</li>
+                                                <li>Team Members</li>
+                                                <li>Contracts</li>
+                                                <li>Infrastructure Upgrades</li>
+                                                <li>Create work plans and timelines</li>
+                                                <li>Analyze gaps</li>
+                                                <li>Configure parameters</li>
+                                                <li>Migrate data</li>
+                                                <li>Test system</li>
+                                                <li>Document system</li>
+                                                <li>Online Payment Solutions (optional)</li>
+                                                <li>Advanced Admin Features 2.0</li>
+                                                <li>User Signup/Login Functionalities</li>
+                                                <li>Advanced User Features</li>
+                                                <li>User Profile Management</li>
+                                                <li>General Configuration Features</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>Money Back Guarantee</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
                                 </div>
                             </div>
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header">
-                                        <span>Professional Website</span>
-                                        <div class="pricing">
-                                            <h5>£1199</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>10 Unique Pages Website</li>
-                                            <li>CMS / Admin Panel Support</li>
-                                            <li>5 Banner Designs</li>
-                                            <li>Mobile Responsive</li>
-                                            <li>8 Stock images</li>
-                                            <li>1 jQuery Slider Banner</li>
-                                            <li>FREE Google Friendly Sitemap</li>
-                                            <li>48 to 72 hours TAT</li>
-                                            <li>Complete Deployment</li>
-                                            <li>3 Social Media Pages Setup (any 3)</li>
-                                            <li>3 Business Emails</li>
-                                            <li>Social Media Integration</li>
-                                            <li>100% Satisfaction Guarantee</li>
-                                            <li>100% Unique Design Guarantee</li>
-                                            <li>100% Money Back Guarantee *</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header">
-                                        <span>Elite Website</span>
-                                        <div class="pricing">
-                                            <h5>£1799</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Upto 20 Unique Pages Website</li>
-                                            <li>Conceptual and Dynamic Website</li>
-                                            <li>Mobile Responsive</li>
-                                            <li>Online Reservation/Appointment Tool (Optional)</li>
-                                            <li>Online Payment Integration (Optional)</li>
-                                            <li>Custom Forms</li>
-                                            <li>Lead Capturing Forms (Optional)</li>
-                                            <li>Striking Hover Effects</li>
-                                            <li>Newsletter Subscription (Optional)</li>
-                                            <li>Newsfeed Integration</li>
-                                            <li>Social Media Integration</li>
-                                            <li>Search Engine Submission</li>
-                                            <li>5 Stock Photos</li>
-                                            <li>3 Unique Banner Design</li>
-                                            <li>1 jQuery Slider Banner</li>
-                                            <li>48 to 72 hours TAT</li>
-                                            <li>Complete Deployment</li>
-                                            <li>100% Satisfaction Guarantee</li>
-                                            <li>100% Unique Design Guarantee</li>
-                                            <li>100% Money Back Guarantee *</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header">
-                                        <span>Corporate Website</span>
-                                        <div class="pricing">
-                                            <h5>£2999</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>30 to 40 Pages Website</li>
-                                            <li>Custom Made, Interactive, Dynamic High End Design</li>
-                                            <li>Custom WP (or) Custom PHP Development</li>
-                                            <li>1 jQuery Slider Banner</li>
-                                            <li>Up to 10 Custom Made Banner Designs</li>
-                                            <li>10 Stock Images</li>
-                                            <li>Unlimited Revisions</li>
-                                            <li>Special Hoover Effects</li>
-                                            <li>Content Management System (CMS)</li>
-                                            <li>Online Appointment/Scheduling/Online Ordering Integration (Optional)</li>
-                                            <li>Online Payment Integration (Optional)</li>
-                                            <li>Multi Lingual (Optional)</li>
-                                            <li>Custom Dynamic Forms (Optional)</li>
-                                            <li>Signup Area (For Newsletters, Offers etc.)</li>
-                                            <li>Search Bar</li>
-                                            <li>Live Feeds of Social Networks integration (Optional)</li>
-                                            <li>Mobile Responsive</li>
-                                            <li>FREE 5 Years Domain Name</li>
-                                            <li>Free Google Friendly Sitemap</li>
-                                            <li>Search Engine Submission</li>
-                                            <li>Industry Specified Team of Expert Designers and Developers</li>
-                                            <li>Complete Deployment</li>
-                                            <li>Dedicated Accounts Manager</li>
-                                            <li>100% Ownership Rights</li>
-                                            <li>100% Satisfaction Guarantee</li>
-                                            <li>100% Unique Design Guarantee</li>
-                                            <li>100% Money Back Guarantee *</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
-                                </div>
-                            </div>
-
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
                         </div>
                     </div>
 
-                    <!-- ===== E-COMMERCE (your real content) ===== -->
-                    <div class="tab-pane fade" id="two" role="tabpanel" aria-labelledby="two-tab">
-                        <div class="row cust-gap">
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item is-featured">
-                                    <div class="package-header">
-                                        <span>Startup Website</span>
-                                        <div class="pricing">
-                                            <h5>£899</h5>
+                    <!-- ========== TAB 3: ECOMMERCE (7 slides) ========== -->
+                    <div class="tab-pane fade" id="ecom-packages" role="tabpanel">
+                        <div class="pricing-swiper swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Brand E-Commerce For Startups -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Brand E-Commerce</span>
+                                            <div class="pricing">
+                                                <h5>£499</h5>
+                                                <span>£999</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
                                         </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Customized & Conceptual Design</li>
+                                                <li>Up-to 50 Products</li>
+                                                <li>Content Management System (CMS)</li>
+                                                <li>Mini Shopping Cart Integration</li>
+                                                <li>Payment Module Integration</li>
+                                                <li>Easy Product Search</li>
+                                                <li>Dedicated Account Manager</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Customized Design</li>
-                                            <li>Up-To 50 Products</li>
-                                            <li>Content Management System (CMS)</li>
-                                            <li>Shopping Cart Integration</li>
-                                            <li>Payment Module Integration</li>
-                                            <li>Easy Product Search</li>
-                                            <li>Dedicated Designer Developer</li>
-                                            <li>Unlimited Revisions</li>
-                                            <li>100% Satisfaction Guarantee</li>
-                                            <li>100% Unique Design Guarantee</li>
-                                            <li>100% Money Back Guarantee *</li>
-                                        </ul>
+                                </div>
+                                <!-- Beginner E-Commerce -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Beginner</span>
+                                            <div class="pricing">
+                                                <h5>£999</h5>
+                                                <span>£1999</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Upto 15 Unique Pages Website</li>
+                                                <li>Conceptual and Dynamic Website</li>
+                                                <li>Content Management System (CMS)</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>Easy Product Search</li>
+                                                <li>Product Reviews</li>
+                                                <li>Up To 100 Products</li>
+                                                <li>Up To 7 Categories</li>
+                                                <li>Full Shopping Cart Integration</li>
+                                                <li>Payment Module Integration</li>
+                                                <li>Sales & Inventory Management</li>
+                                                <li>Jquery Slider</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>FREE 1 Years Hosting</li>
+                                                <li>Custom Email Addresses</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>Youtube Channel Setup</li>
+                                                <li>Instagram Page Design</li>
+                                                <li>Dedicated Account Manager</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
+                                </div>
+                                <!-- Corporate E-Commerce -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Corporate</span>
+                                            <div class="pricing">
+                                                <h5>£1799</h5>
+                                                <span>£3599</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Unique Pages Website</li>
+                                                <li>Conceptual and Dynamic Website</li>
+                                                <li>Content Management System (CMS)</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>Easy Product Search</li>
+                                                <li>Product Reviews</li>
+                                                <li>Unlimited Products</li>
+                                                <li>Unlimited Categories</li>
+                                                <li>Full Shopping Cart Integration</li>
+                                                <li>Payment Module Integration</li>
+                                                <li>Sales & Inventory Management</li>
+                                                <li>Jquery Slider</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>FREE 3 Years Hosting</li>
+                                                <li>Custom Email Addresses</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>Youtube Channel Setup</li>
+                                                <li>Instagram Page Design</li>
+                                                <li>Dedicated Account Manager</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Elite Ecommerce -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Elite</span>
+                                            <div class="pricing">
+                                                <h5>£3694</h5>
+                                                <span>£7388</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>UNLIMITED Logo Design Concepts</li>
+                                                <li>By 6 Award Winning Designers</li>
+                                                <li>Icon Design</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>Print Media</li>
+                                                <li>Stationary Design (BusinessCard,Letterhead & Envelope)</li>
+                                                <li>Invoice Design, Email Signature</li>
+                                                <li>Bi-Fold Brochure (OR) 2 Sided Flyer Design</li>
+                                                <li>Product Catalog Design</li>
+                                                <li>Sign age Design (OR) Label Design</li>
+                                                <li>T-Shirt Design (OR) Car Wrap Design</li>
+                                                <li>Website</li>
+                                                <li>E-Commerce Store Design</li>
+                                                <li>Product Detail Page Design</li>
+                                                <li>Unique Banner Slider</li>
+                                                <li>Featured Products Showcase</li>
+                                                <li>Full Shopping Cart Integration</li>
+                                                <li>Unlimited Products</li>
+                                                <li>Unlimited Categories</li>
+                                                <li>Product Rating & Reviews</li>
+                                                <li>Easy Product Search</li>
+                                                <li>Payment Gateway Integration</li>
+                                                <li>Multi-currency Support</li>
+                                                <li>Content Management System</li>
+                                                <li>Cutomer Log-in Area</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>Social Media Plugins Integration</li>
+                                                <li>Tell a Friend Feature</li>
+                                                <li>Social Media Pages</li>
+                                                <li>Facebook , Twitter, YouTube, Google+ & Pinterest Page Designs</li>
+                                                <li>Value Added Services</li>
+                                                <li>Dedicated Account Manager</li>
+                                                <li>Unlimited Revisions</li>
+                                                <li>All Final File Formats</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee *</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Custom Ecommerce Marketplace -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Custom Marketplace</span>
+                                            <div class="pricing">
+                                                <h5>£6999</h5>
+                                                <span>£14000</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Page Website</li>
+                                                <li>Unique Pages and UI Design</li>
+                                                <li>Complete Custom Development</li>
+                                                <li>Newsfeed Integration</li>
+                                                <li>Social Media Plugins Integration</li>
+                                                <li>Advanced Ecommerce Marketplace Features</li>
+                                                <li>Inventory Management</li>
+                                                <li>CRM (Customer Relation Management System)</li>
+                                                <li>Advanced Admin Features 2.0</li>
+                                                <li>Advanced User Features</li>
+                                                <li>Dashboard and Analytics</li>
+                                                <li>Seller/Shipping Distribution</li>
+                                                <li>Seller Profile Management</li>
+                                                <li>User Profile Management</li>
+                                                <li>General Configuration Features</li>
+                                                <li>Revenue Models</li>
+                                                <li>Featured products</li>
+                                                <li>Google advertisements</li>
+                                                <li>Flash sales Module</li>
+                                                <li>Loyalty Rewards Module</li>
+                                                <li>Upto 40 Stock images</li>
+                                                <li>10 Unique Banner Designs</li>
+                                                <li>JQuery Slider</li>
+                                                <li>Search Engine Submission</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>Social Media Page Designs (Facebook, Twitter, Instagram)</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>Money Back Guarantee</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Automated-Interactive Ecommerce -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Automated-Interactive</span>
+                                            <div class="pricing">
+                                                <h5>£9999</h5>
+                                                <span>£19998</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Page Website</li>
+                                                <li>Custom Content Management System (CMS)</li>
+                                                <li>Unique Pages and UI Design</li>
+                                                <li>Complete Custom Development</li>
+                                                <li>Process Automation Tools</li>
+                                                <li>Newsfeed Integration</li>
+                                                <li>Social Media Plugins Integration</li>
+                                                <li>Upto 40 Stock images</li>
+                                                <li>10 Unique Banner Designs</li>
+                                                <li>JQuery Slider</li>
+                                                <li>Search Engine Submission</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>FREE 5 Years Hosting</li>
+                                                <li>Custom Email Addresses</li>
+                                                <li>Social Media Page Designs (Facebook, Twitter, Instagram)</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>Money Back Guarantee</li>
+                                                <li><strong>Automated Inventory/Shipping/Supplier Module:</strong></li>
+                                                <li>Manage thousands to millions of inventory with ease and check stock levels in real-time. Receive low inventory notifications and generate purchase orders to replenish your stock.</li>
+                                                <li>Suppliers Integration (API NEEDED)</li>
+                                                <li>Shipper Integration (API NEEDED)</li>
+                                                <li>Order management</li>
+                                                <li>LOT numbers and expire date tracking</li>
+                                                <li>Transfer stock between warehouses (If Warehouse - API NEEDED)</li>
+                                                <li>Receive stock into a specific warehouse (If Warehouse - API NEEDED)</li>
+                                                <li>Fulfill orders from a particular warehouse (If Warehouse - API NEEDED)</li>
+                                                <li>Stock Management</li>
+                                                <li>Actionable Insights</li>
+                                                <li>Real- Time Visibility</li>
+                                                <li>Inventory Opportunities</li>
+                                                <li><strong>Advanced Features: (API Needed For Suppliers/Warehouse)</strong></li>
+                                                <li>Speak to suppliers during trivial conversations.</li>
+                                                <li>Set and send actions to suppliers regarding governance and compliance materials. Place purchasing requests.</li>
+                                                <li>Research and answer internal questions regarding procurement functionalities or a supplier/supplier set.</li>
+                                                <li>Receiving/filing/documentation of invoices and payments/order requests</li>
+                                                <li>Machine Learning (ML) for Supply Chain Planning (SCP)</li>
+                                                <li>Machine Learning for Warehouse Management</li>
+                                                <li>Natural Language Processing (NLP) for Data Cleansing and Building Data Robustness</li>
+                                                <li><strong>Automated Invoices & Estimates</strong></li>
+                                                <li>Create beautiful, professional invoices & estimates in just a few seconds and then instantly email them as PDF's directly to your customers or prospects.</li>
+                                                <li>Automated Split invoicing</li>
+                                                <li>Automated Combine invoices</li>
+                                                <li>Invoice templates</li>
+                                                <li><strong>Automated Barcode Scanning</strong></li>
+                                                <li>Scan inventory into your orders, generate barcodes for your documents, and search for inventory or documents by scanning barcodes.</li>
+                                                <li><strong>Locations and Zones</strong></li>
+                                                <li>Have multiple warehouses, offices, or retail stores? No problem. Easily track where all your inventory is by organizing everything into locations and zones. Organize inventory items using custom attributes such as size, color, and location. View how many you have globally or at each location.</li>
+                                                <li><strong>Customer Accounts</strong></li>
+                                                <li>Performance and analytics</li>
+                                                <li>Customization of Personal Details</li>
+                                                <li>Process management</li>
+                                                <li>Sales Automation</li>
+                                                <li>Team Collaboration</li>
+                                                <li>Marketing Automation</li>
+                                                <li>Security</li>
+                                                <li>Integrations</li>
+                                                <li>Mobile Notifications</li>
+                                                <li>Sales Reports</li>
+                                                <li>Trend Analytics</li>
+                                                <li>Forecasting</li>
+                                                <li>Territory Management</li>
+                                                <li>Account Management</li>
+                                                <li>Event Integration</li>
+                                                <li>Advanced Data Security</li>
+                                                <li><strong>Purchase Orders</strong></li>
+                                                <li>With integrated purchase orders, you can easily replenish your inventory levels by ordering more stock and even track when those new items will arrive.</li>
+                                                <li>Partial orders fulfill</li>
+                                                <li>Backordering</li>
+                                                <li><strong>Financial Reports</strong></li>
+                                                <li>Generate extremely detailed reports for your inventory, sales and services. Filter your reports by date-range and category to see what's making you the most money.</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Custom CRM-ERP Portal Website -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Custom CRM-ERP</span>
+                                            <div class="pricing">
+                                                <h5>£15000</h5>
+                                                <span>£30000</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Page Website</li>
+                                                <li>Unique Pages and UI Design</li>
+                                                <li>Complete Custom Development</li>
+                                                <li>Newsfeed Integration</li>
+                                                <li>CRM (Customer Relation Management System)</li>
+                                                <li>Performance and analytics</li>
+                                                <li>Customization of Personal Details</li>
+                                                <li>Process management</li>
+                                                <li>Sales Automation</li>
+                                                <li>Team Collaboration</li>
+                                                <li>Marketing Automation</li>
+                                                <li>Security</li>
+                                                <li>Integrations</li>
+                                                <li>Mobile Notifications</li>
+                                                <li>Sales Reports</li>
+                                                <li>Trend Analytics</li>
+                                                <li>Forecasting</li>
+                                                <li>Territory Management</li>
+                                                <li>Account Management</li>
+                                                <li>Event Integration</li>
+                                                <li>Advanced Data Security</li>
+                                                <li>Opportunity Management</li>
+                                                <li>Sales Forecasting</li>
+                                                <li>Call/Video Logging</li>
+                                                <li>Quotes</li>
+                                                <li>Contracts</li>
+                                                <li>Document Library</li>
+                                                <li>Case Management</li>
+                                                <li>Analytics and Dashboards</li>
+                                                <li>Lead Management</li>
+                                                <li>Resource Management</li>
+                                                <li>Analytics</li>
+                                                <li>Web Intelligence</li>
+                                                <li>Automated Emails, Invoices & Estimates</li>
+                                                <li>Automated Split invoicing</li>
+                                                <li>Automated Combine invoices</li>
+                                                <li>Invoice templates</li>
+                                                <li>Financial Reports</li>
+                                                <li>Generate extremely detailed reports for your sales and services. Filter your reports by date-range and category to see what's making you the most money.</li>
+                                                <li>Generate automated sales reports</li>
+                                                <li>Core Modules</li>
+                                                <li>Human Resources</li>
+                                                <li>Integration</li>
+                                                <li>Business Intelligence</li>
+                                                <li>Sales/Marketing</li>
+                                                <li>Finance</li>
+                                                <li>Core Features</li>
+                                                <li>Reporting</li>
+                                                <li>Accounting</li>
+                                                <li>Tracking and Visibility</li>
+                                                <li>Centralized Modules</li>
+                                                <li>ERP Database</li>
+                                                <li>Human Resources Management</li>
+                                                <li>Business Process Management</li>
+                                                <li>Enterprise Analytics</li>
+                                                <li>Business Intelligence</li>
+                                                <li>Centralized Modules</li>
+                                                <li>ERP Database</li>
+                                                <li>Integrations</li>
+                                                <li>If (Manufacturing) (Optional)</li>
+                                                <li>Accounting</li>
+                                                <li>Distribution</li>
+                                                <li>Business Intelligence</li>
+                                                <li>Insights</li>
+                                                <li>Standardization</li>
+                                                <li>Procurement</li>
+                                                <li>Reporting and Analytics</li>
+                                                <li>Forecasting</li>
+                                                <li>Projection</li>
+                                                <li>Enterprise-wide integration</li>
+                                                <li>Real-Time Operations</li>
+                                                <li>Problem definition</li>
+                                                <li>Description of the program’s objectives and scope</li>
+                                                <li>Assumptions</li>
+                                                <li>Implementation costs</li>
+                                                <li>Implementation schedule</li>
+                                                <li>Development and operational risks</li>
+                                                <li>Projected benefits</li>
+                                                <li>Team Members</li>
+                                                <li>Contracts</li>
+                                                <li>Infrastructure Upgrades</li>
+                                                <li>Create work plans and timelines</li>
+                                                <li>Analyze gaps</li>
+                                                <li>Configure parameters</li>
+                                                <li>Migrate data</li>
+                                                <li>Test system</li>
+                                                <li>Document system</li>
+                                                <li>Advanced Admin Features 2.0</li>
+                                                <li>User Signup/Login Functionalities</li>
+                                                <li>Advanced User Features</li>
+                                                <li>User Profile Management</li>
+                                                <li>General Configuration Features</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>Money Back Guarantee</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
                                 </div>
                             </div>
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header">
-                                        <span>Professional Website</span>
-                                        <div class="pricing">
-                                            <h5>£1499</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Customized Design</li>
-                                            <li>Up-To 100 - 250 Products</li>
-                                            <li>Content Management System (CMS)</li>
-                                            <li>Full Shopping Cart Integration</li>
-                                            <li>Payment Module Integration</li>
-                                            <li>Easy Product Search</li>
-                                            <li>Product Reviews</li>
-                                            <li>5 Promotional Banners</li>
-                                            <li>Team Of Expert Designers Developers</li>
-                                            <li>Unlimited Revisions</li>
-                                            <li>100% Satisfaction Guarantee</li>
-                                            <li>100% Unique Design Guarantee</li>
-                                            <li>100% Money Back Guarantee *</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header">
-                                        <span>Elite Website</span>
-                                        <div class="pricing">
-                                            <h5>£2499</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Unlimited Pages Website with Unique Design</li>
-                                            <li>5 Custom Logo Design</li>
-                                            <li>CMS / Backend Adminstrative System</li>
-                                            <li>Upto 250 - 1000 Products</li>
-                                            <li>FREE Unlimited Revisions</li>
-                                            <li>Custom Shopping Cart Integration</li>
-                                            <li>Multiple Payment Module Integration</li>
-                                            <li>Multiple Shipping Module Integration</li>
-                                            <li>Product Ratings Reviews</li>
-                                            <li>Sales Inventory Management System</li>
-                                            <li>Multiple Currency Support</li>
-                                            <li>Customer Login Area (Sign-Up Sign-In)</li>
-                                            <li>Mobile Responsive</li>
-                                            <li>Social Media Designs (Facebook, Twitter, Youtube)</li>
-                                            <li>Dedicated Team of Expert Designers Developers</li>
-                                            <li>Dedicated Project Manager</li>
-                                            <li>News Letter Subscription</li>
-                                            <li>100% Satisfaction Guarantee</li>
-                                            <li>100% Money Back Guarantee *</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header">
-                                        <span>Advance Website</span>
-                                        <div class="pricing">
-                                            <h5>£3999</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Custom designed Homepage (3x concepts)</li>
-                                            <li>20 Custom designed Inner pages</li>
-                                            <li>Interactive and Dynamic Website Design</li>
-                                            <li>Unlimited Products with Unlimited Categories</li>
-                                            <li>Upto 20 Categories</li>
-                                            <li>25 Premium Stock Photos</li>
-                                            <li>15 Promotional Banners</li>
-                                            <li>2 Landing Pages Design</li>
-                                            <li>Interactive jQuery Slider</li>
-                                            <li>Customer Login/Signup Area</li>
-                                            <li>Complete Database Creation</li>
-                                            <li>Live Chat/Bot Chat Integration (Optional)</li>
-                                            <li>Shipping Merchant Integration</li>
-                                            <li>Multi-Currency Support (Optional)</li>
-                                            <li>Dropshipping Integration (Optional)</li>
-                                            <li>Content Management System</li>
-                                            <li>Sales Inventory Management</li>
-                                            <li>Manage orders (track order, billing history, order status, automated invoicing)</li>
-                                            <li>Product offers (wish-list, discount options, coupon codes)</li>
-                                            <li>Multiple Product variation (Color, Size, Quantity, and other attributes)</li>
-                                            <li>Intelligent search system with filtering options (search by price, categories, Styles, etc)</li>
-                                            <li>Product sorting (Newest, Featured, Popular, Best Seller)</li>
-                                            <li>Product rating reviews</li>
-                                            <li>Easy Product Search</li>
-                                            <li>Full Shopping Cart Integration</li>
-                                            <li>Payment Module Integration</li>
-                                            <li>Guest Checkout</li>
-                                            <li>Social Media Integration (Facebook, Twitter, LinkedIn)</li>
-                                            <li>3rd Party API Integration</li>
-                                            <li>1 year free hosting</li>
-                                            <li>1 year free domain registration</li>
-                                            <li>SEO friendly coding (Meta-tags, Meta Titles, Meta Description, Keywords, W3C compliant etc)</li>
-                                            <li>On-page SEO configuration</li>
-                                            <li>Search Engine Indexing (Google, Yahoo, Bing, etc)</li>
-                                            <li>Cross platform (Desktop, iPhone, Android, etc) responsive compatibility</li>
-                                            <li>Cross browser (Chrome, Firefox, Safari, etc) compatibility</li>
-                                            <li>Email Marketing Campaigns</li>
-                                            <li>Fast Load Time</li>
-                                            <li>Security plugins</li>
-                                            <li>W3C Certified HTML</li>
-                                            <li>Google Friendly Sitemap</li>
-                                            <li>Google Analytic Installation</li>
-                                            <li>Google Webmaster Tool</li>
-                                            <li>Complete Deployment</li>
-                                            <li>5 Business Email Address</li>
-                                            <li>180 Days Free Maintenance (Post-launch support)</li>
-                                            <li>How-to-use Training Manual for CMS</li>
-                                            <li>Industry Specified Team of Expert Designers and Developers</li>
-                                            <li>Dedicated Account Manager</li>
-                                            <li>24/7 Customer Support</li>
-                                            <li>Unlimited Revisions</li>
-                                            <li>100% Ownership Rights</li>
-                                            <li>Marketplace Development - (£749)</li>
-                                            <li>30 Seconds Explainer Video - (£349)</li>
-                                            <li>100% Satisfaction Guarantee</li>
-                                            <li>100% Unique Design Guarantee</li>
-                                            <li>100% Money Back Guarantee *</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Order Now</a></div>
-                                </div>
-                            </div>
-
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="branding" role="tabpanel" aria-labelledby="branding-tab">
-                        <div class="row cust-gap">
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item is-featured">
-                                    <div class="package-header"><span>Basic Branding</span>
-                                        <div class="pricing">
-                                            <h5>£ 149</h5>
+                    <!-- ========== TAB 4: BRANDING (5 slides) ========== -->
+                    <div class="tab-pane fade" id="branding-packages" role="tabpanel">
+                        <div class="pricing-swiper swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Startup Collateral Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Startup</span>
+                                            <div class="pricing">
+                                                <h5>£49</h5>
+                                                <span>£99</span>
+                                            </div>
+                                            <p class="white">Add on: £30 for 24 – 48 Hours Rush Delivery</p>
                                         </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>2 Stationery Design Set</li>
+                                                <li>Fax Template</li>
+                                                <li>Print Ready Formats</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Money Back Guarantee *</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Logo + Brand Colors</li>
-                                            <li>Basic Style Guide</li>
-                                            <li>2 Revisions</li>
-                                        </ul>
+                                </div>
+                                <!-- Collateral Classic Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Classic</span>
+                                            <div class="pricing">
+                                                <h5>£129</h5>
+                                                <span>£259</span>
+                                            </div>
+                                            <p class="white">Add on: £60 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>2 Stationery Design Set</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>Flyer Design</li>
+                                                <li>Brochure Design (Bi-fold/Tri-fold)</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Money Back Guarantee *</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                </div>
+                                <!-- Premium Collateral Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Premium</span>
+                                            <div class="pricing">
+                                                <h5>£199</h5>
+                                                <span>£399</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>2 Stationery Design Set</li>
+                                                <li>Packaging Design</li>
+                                                <li>UNLIMITED Revisions</li>
+                                                <li>T-Shirt Design</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Money Back Guarantee *</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Unlimited Collateral Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Unlimited</span>
+                                            <div class="pricing">
+                                                <h5>£294</h5>
+                                                <span>£499</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>2 Stationery Design Set</li>
+                                                <li>Menu Card Design</li>
+                                                <li>T-Shirt Design</li>
+                                                <li>1 Banner Design</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Money Back Guarantee *</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Complete Branding Solution -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Complete Branding</span>
+                                            <div class="pricing">
+                                                <h5>£999</h5>
+                                                <span>£1989</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Custom Logo Design Concepts</li>
+                                                <li>6 Dedicated Designers</li>
+                                                <li>UNLIMITED Pages Website</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>Icon Design</li>
+                                                <li>Business Card, Letterhead, Envelope</li>
+                                                <li>MS Word Letterhead</li>
+                                                <li>5 Stock Photos + 3 Banner Designs</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>All Final File Formats</li>
+                                                <li>Dedicated Account Manager</li>
+                                                <li>100% Ownership Rights</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Unique Design Guarantee</li>
+                                                <li>100% Money Back Guarantee</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Standard Branding</span>
-                                        <div class="pricing">
-                                            <h5>£ 299</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Logo + Full Brand Kit</li>
-                                            <li>Typography + Color System</li>
-                                            <li>Business Card Design</li>
-                                            <li>5 Revisions</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Premium Branding</span>
-                                        <div class="pricing">
-                                            <h5>£ 599</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Complete Brand Identity</li>
-                                            <li>Social Media Kit</li>
-                                            <li>Stationery Design</li>
-                                            <li>Unlimited Revisions</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="seo" role="tabpanel" aria-labelledby="seo-tab">
-                        <div class="row cust-gap">
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item is-featured">
-                                    <div class="package-header"><span>Starter SEO</span>
-                                        <div class="pricing">
-                                            <h5>£ 199/mo</h5>
+                    <!-- ========== TAB 5: SEO (4 slides) ========== -->
+                    <div class="tab-pane fade" id="seo-packages" role="tabpanel">
+                        <div class="pricing-swiper swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Startup SEO Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Startup</span>
+                                            <div class="pricing">
+                                                <h5>£499</h5>
+                                                <span>£898</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
                                         </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>5 Keywords</li>
+                                                <li>Guaranteed Ranking on Google</li>
+                                                <li>Off-site Optimization</li>
+                                                <li>Link Building</li>
+                                                <li>Social Bookmarking</li>
+                                                <li>Basic Analytical Report</li>
+                                                <li>In-depth Site Analysis</li>
+                                                <li>Content Duplicity Check</li>
+                                                <li>Initial Backlinks analysis</li>
+                                                <li>Google Penalty Check</li>
+                                                <li>Mobile Usability Check</li>
+                                                <li>Competition Analysis</li>
+                                                <li>Keyword Research</li>
+                                                <li>Informational Content Writing & Sharing (2 - Per Month)</li>
+                                                <li>Blog Writing (1 - Per Month)</li>
+                                                <li>Press Release Social Bookmarking (5 - Per Month)</li>
+                                                <li>NAP Syndication</li>
+                                                <li>Google My Business / Bing Local Listing</li>
+                                                <li>Citation Building</li>
+                                                <li>Classified Submissions</li>
+                                                <li>Google Analytics Analysis Report</li>
+                                                <li>SEO Reports</li>
+                                                <li>Search Engine Rank Report</li>
+                                                <li>Dedicated Accounts Manager</li>
+                                                <li>Monthly Action Plan</li>
+                                                <li>Activity Report</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>On-page SEO (5 pages)</li>
-                                            <li>Keyword Research</li>
-                                            <li>Monthly Report</li>
-                                        </ul>
+                                </div>
+                                <!-- Identity SEO Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Identity</span>
+                                            <div class="pricing">
+                                                <h5>£849</h5>
+                                                <span>£1698</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>10 Keywords</li>
+                                                <li>Guaranteed Ranking on Google</li>
+                                                <li>Off-site Optimization</li>
+                                                <li>On-site Optimization</li>
+                                                <li>Link Building</li>
+                                                <li>Social Bookmarking</li>
+                                                <li>In-depth Site Analysis</li>
+                                                <li>Content Duplicacy Check</li>
+                                                <li>Initial Backlinks analysis</li>
+                                                <li>Google Penalty Check</li>
+                                                <li>Mobile Usability Check</li>
+                                                <li>Competition Analysis</li>
+                                                <li>Keyword Research</li>
+                                                <li>Title & Meta Tags Optimization</li>
+                                                <li>Content Optimization</li>
+                                                <li>Page Speed Analysis & Optimization</li>
+                                                <li>HTML Code Cleanup & Optimization</li>
+                                                <li>Internal Link Structuring & Optimization</li>
+                                                <li>Pages H tags Optimization</li>
+                                                <li>Canonicalization/301 Redirect</li>
+                                                <li>Website Page Load Optimization</li>
+                                                <li>Schema Markup Implementation</li>
+                                                <li>Image & Hyperlink Optimization</li>
+                                                <li>Robots.txt Creation/Analysis</li>
+                                                <li>Blog Writing (2 - Per Month)</li>
+                                                <li>Informational Content Writing & Sharing (1 Per Month)</li>
+                                                <li>Press Release Writing & Distribution</li>
+                                                <li>Press Release Social Bookmarking</li>
+                                                <li>Google Webmaster Tools Setup</li>
+                                                <li>Google Analytics Setup & Integration</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                </div>
+                                <!-- Elite SEO Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Elite</span>
+                                            <div class="pricing">
+                                                <h5>£1549</h5>
+                                                <span>£3098</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>20 Keywords</li>
+                                                <li>Guaranteed Ranking on Google</li>
+                                                <li>Off-site Optimization</li>
+                                                <li>On-site Optimization</li>
+                                                <li>Link Building</li>
+                                                <li>Social Bookmarking</li>
+                                                <li>In-depth Site Analysis</li>
+                                                <li>Content Duplicacy Check</li>
+                                                <li>Initial Backlinks analysis</li>
+                                                <li>Google Penalty Check</li>
+                                                <li>Mobile Usability Check</li>
+                                                <li>Competition Analysis</li>
+                                                <li>Keyword Research</li>
+                                                <li>Page Speed Analysis & Optimization</li>
+                                                <li>Title & Meta Tags Optimization</li>
+                                                <li>Content Optimization</li>
+                                                <li>HTML Code Cleanup & Optimization</li>
+                                                <li>Internal Link Structuring & Optimization</li>
+                                                <li>Pages H tags Optimization</li>
+                                                <li>Canonicalization/301 Redirect</li>
+                                                <li>Website Page Load Optimization</li>
+                                                <li>Robots.txt Creation/Analysis</li>
+                                                <li>Press Release Writing & Distribution</li>
+                                                <li>Press Release Social Bookmarking</li>
+                                                <li>Schema Markup Implementation</li>
+                                                <li>Image & Hyperlink Optimization</li>
+                                                <li>Google Webmaster Tools Setup</li>
+                                                <li>Google Analytics Setup & Integration</li>
+                                                <li>Blog Writing (2 - Per Month)</li>
+                                                <li>Informational Content Writing & Sharing (1 Per Month)</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Professional SEO Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Professional</span>
+                                            <div class="pricing">
+                                                <h5>£2149</h5>
+                                                <span>£4298</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>30 Keywords</li>
+                                                <li>Guaranteed Ranking on Google</li>
+                                                <li>Off-site Optimization</li>
+                                                <li>On-site Optimization</li>
+                                                <li>Link Building</li>
+                                                <li>Social Bookmarking</li>
+                                                <li>In-depth Site Analysis</li>
+                                                <li>Content Duplicacy Check</li>
+                                                <li>Initial Backlinks analysis</li>
+                                                <li>Google Penalty Check</li>
+                                                <li>Mobile Usability Check</li>
+                                                <li>Competition Analysis</li>
+                                                <li>Keyword Research</li>
+                                                <li>Page Speed Analysis & Optimization</li>
+                                                <li>Title & Meta Tags Optimization</li>
+                                                <li>Content Optimization</li>
+                                                <li>HTML Code Cleanup & Optimization</li>
+                                                <li>Internal Link Structuring & Optimization</li>
+                                                <li>Pages H tags Optimization</li>
+                                                <li>Canonicalization/301 Redirect</li>
+                                                <li>Website Page Load Optimization</li>
+                                                <li>Robots.txt Creation/Analysis</li>
+                                                <li>Press Release Writing & Distribution</li>
+                                                <li>Press Release Social Bookmarking</li>
+                                                <li>Schema Markup Implementation</li>
+                                                <li>Image & Hyperlink Optimization</li>
+                                                <li>Google Webmaster Tools Setup</li>
+                                                <li>Google Analytics Setup & Integration</li>
+                                                <li>Blog Writing (2 - Per Month)</li>
+                                                <li>Informational Content Writing & Sharing (1 Per Month)</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Growth SEO</span>
-                                        <div class="pricing">
-                                            <h5>£ 399/mo</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>On-page + Technical SEO</li>
-                                            <li>Content Optimization</li>
-                                            <li>Link Building (10/mo)</li>
-                                            <li>Bi-Weekly Report</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Enterprise SEO</span>
-                                        <div class="pricing">
-                                            <h5>£ 799/mo</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>Full Site SEO Overhaul</li>
-                                            <li>Competitor Analysis</li>
-                                            <li>Link Building (25/mo)</li>
-                                            <li>Dedicated SEO Manager</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="video" role="tabpanel" aria-labelledby="video-tab">
-                        <div class="row cust-gap">
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item is-featured">
-                                    <div class="package-header"><span>Basic Animation</span>
-                                        <div class="pricing">
-                                            <h5>£ 249</h5>
+                    <!-- ========== TAB 6: VIDEO ANIMATION (6 slides) ========== -->
+                    <div class="tab-pane fade" id="video-packages" role="tabpanel">
+                        <div class="pricing-swiper swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Startup Video Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Startup</span>
+                                            <div class="pricing">
+                                                <h5>£499</h5>
+                                                <span>£998</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
                                         </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>30s Duration</li>
+                                                <li>Premium Script Writer</li>
+                                                <li>Storyboard Design</li>
+                                                <li>Hand drawn illustrations</li>
+                                                <li>Animation effects & visualization</li>
+                                                <li>Music And Foley</li>
+                                                <li>Voice Over All Accents</li>
+                                                <li>Unlimited Revisions</li>
+                                                <li>4 weeks delivery</li>
+                                                <li>Sample themes</li>
+                                                <li>Dedicated account manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>30 Sec Explainer Video</li>
-                                            <li>Basic Script Writing</li>
-                                            <li>2 Revisions</li>
-                                        </ul>
+                                </div>
+                                <!-- Delux Video Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Delux</span>
+                                            <div class="pricing">
+                                                <h5>£899</h5>
+                                                <span>£1798</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>60s Duration - HD 1080</li>
+                                                <li>Premium Script Writer</li>
+                                                <li>Storyboard Design</li>
+                                                <li>Hand drawn illustrations</li>
+                                                <li>Animation effects & visualization</li>
+                                                <li>Music And Foley</li>
+                                                <li>Voice Over All Accents</li>
+                                                <li>Unlimited Revisions</li>
+                                                <li>4 weeks delivery</li>
+                                                <li>Sample themes</li>
+                                                <li>Dedicated account manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                </div>
+                                <!-- Platinum Video Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Platinum</span>
+                                            <div class="pricing">
+                                                <h5>£1199</h5>
+                                                <span>£2398</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>90s Duration - HD 1080</li>
+                                                <li>Premium Script Writer</li>
+                                                <li>Storyboard Design</li>
+                                                <li>Hand drawn illustrations</li>
+                                                <li>Animation effects & visualization</li>
+                                                <li>Music And Foley</li>
+                                                <li>Voice Over All Accents</li>
+                                                <li>Unlimited Revisions</li>
+                                                <li>4 weeks delivery</li>
+                                                <li>Sample themes</li>
+                                                <li>Dedicated account manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Diamond Video Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Diamond</span>
+                                            <div class="pricing">
+                                                <h5>£1399</h5>
+                                                <span>£2798</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>120s Duration - HD 1080</li>
+                                                <li>Premium Script Writer</li>
+                                                <li>Storyboard Design</li>
+                                                <li>Hand drawn illustrations</li>
+                                                <li>Character Animation</li>
+                                                <li>2D/3D Design Elements</li>
+                                                <li>Animation effects & visualization</li>
+                                                <li>Music And Foley</li>
+                                                <li>Voice Over All Accents</li>
+                                                <li>Unlimited Revisions</li>
+                                                <li>4 weeks delivery</li>
+                                                <li>Sample themes</li>
+                                                <li>Dedicated account manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Startup 3D Animation Video Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Startup 3D</span>
+                                            <div class="pricing">
+                                                <h5>£1799</h5>
+                                                <span>£3598</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>30s Duration - HD 1080</li>
+                                                <li>Unlimited Edits/Revisions & Concepts</li>
+                                                <li>Premium Script Writer</li>
+                                                <li>Custom visuals concept storyboard</li>
+                                                <li>3D Modeling</li>
+                                                <li>Rigging/Texturing</li>
+                                                <li>Animation</li>
+                                                <li>Lighting</li>
+                                                <li>Camera Setting</li>
+                                                <li>Rendering</li>
+                                                <li>Compositing and Special VFX</li>
+                                                <li>Music and Foley</li>
+                                                <li>Custom Setting, Character & Graphics</li>
+                                                <li>Animation Effects & Visualization</li>
+                                                <li>Voice Over - All accents (M/F)</li>
+                                                <li>Editing and Final Output</li>
+                                                <li>Dedicated account manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Advance 3D Animation Video Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Advance 3D</span>
+                                            <div class="pricing">
+                                                <h5>£2199</h5>
+                                                <span>£4398</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>60s Duration - HD 1080</li>
+                                                <li>Unlimited Edits/Revisions & Concepts</li>
+                                                <li>Professional Script</li>
+                                                <li>Custom visuals concept storyboard</li>
+                                                <li>3D Modeling</li>
+                                                <li>Broadcast quality production values</li>
+                                                <li>Rigging/Texturing</li>
+                                                <li>Animation</li>
+                                                <li>Lighting</li>
+                                                <li>Camera Setting</li>
+                                                <li>Rendering</li>
+                                                <li>Compositing and Special VFX</li>
+                                                <li>Music and Foley</li>
+                                                <li>Custom Setting, 2 Characters & Graphics</li>
+                                                <li>Animation Effects & Visualization</li>
+                                                <li>Voice Over - All accents (M/F)</li>
+                                                <li>Editing and Final Output</li>
+                                                <li>Dedicated account manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Standard Animation</span>
-                                        <div class="pricing">
-                                            <h5>£ 499</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>60 Sec Explainer Video</li>
-                                            <li>Custom Voiceover</li>
-                                            <li>Script + Storyboard</li>
-                                            <li>4 Revisions</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Premium Animation</span>
-                                        <div class="pricing">
-                                            <h5>£ 899</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>90 Sec HD Animation</li>
-                                            <li>Custom Characters</li>
-                                            <li>Sound Design</li>
-                                            <li>Unlimited Revisions</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="content" role="tabpanel" aria-labelledby="content-tab">
-                        <div class="row cust-gap">
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item is-featured">
-                                    <div class="package-header"><span>Basic Content</span>
-                                        <div class="pricing">
-                                            <h5>£ 99</h5>
+                    <!-- ========== TAB 7: COMBO PACKAGES (5 slides) ========== -->
+                    <div class="tab-pane fade" id="combo-packages" role="tabpanel">
+                        <div class="pricing-swiper swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Basic Combo Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Basic</span>
+                                            <div class="pricing">
+                                                <h5>£499</h5>
+                                                <span>£998</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
                                         </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>5 Custom Logo Design Concepts</li>
+                                                <li>By 2 Designers</li>
+                                                <li>Icon Design</li>
+                                                <li>Business Card, Letterhead, Envelope, Fax Template</li>
+                                                <li>MS Word Letterhead</li>
+                                                <li>5 Page Website</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>Team of Expert Designers & Developers</li>
+                                                <li>8 Stock images</li>
+                                                <li>5 Banner Designs</li>
+                                                <li>jQuery Sliders</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>Complete Deployment</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>YouTube Page Design</li>
+                                                <li>All Final File Formats</li>
+                                                <li>Dedicated Account Manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>5 Web Pages (up to 500 words)</li>
-                                            <li>Basic SEO Keywords</li>
-                                            <li>1 Revision</li>
-                                        </ul>
+                                </div>
+                                <!-- Startup Combo Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Startup</span>
+                                            <div class="pricing">
+                                                <h5>£449</h5>
+                                                <span>£898</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>5 Custom Logo Design Concepts</li>
+                                                <li>By 2 Designers</li>
+                                                <li>Icon Design</li>
+                                                <li>Business Card, Letterhead, Envelope, Fax Template</li>
+                                                <li>MS Word Letterhead</li>
+                                                <li>5 Page Website</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>Team of Expert Designers & Developers</li>
+                                                <li>8 Stock images</li>
+                                                <li>5 Banner Designs</li>
+                                                <li>jQuery Sliders</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>Complete Deployment</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>YouTube Page Design</li>
+                                                <li>All Final File Formats</li>
+                                                <li>Dedicated Account Manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                </div>
+                                <!-- Professional Combo Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Professional</span>
+                                            <div class="pricing">
+                                                <h5>£1399</h5>
+                                                <span>£2799</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Logo Concepts</li>
+                                                <li>8 Dedicated Designers</li>
+                                                <li>Icon Design</li>
+                                                <li>2 Free Custom Stationary Designs</li>
+                                                <li>MS Word Letterhead</li>
+                                                <li>Trifold Brochure Design</li>
+                                                <li>Presentation Folder Design</li>
+                                                <li>Conceptual and Dynamic Liquid Website</li>
+                                                <li>Team of Expert Designers & Developers</li>
+                                                <li>Mobile Responsive</li>
+                                                <li>Online Reservation/Appointment Tool (Optional)</li>
+                                                <li>Custom Forms</li>
+                                                <li>Lead Capturing Forms (Optional)</li>
+                                                <li>Newsfeed Integration</li>
+                                                <li>Social Media Integration</li>
+                                                <li>Search Engine Submission</li>
+                                                <li>15 Stock images</li>
+                                                <li>8 Unique Banner Designs</li>
+                                                <li>jQuery Sliders</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>YouTube Page Design</li>
+                                                <li>Google+ Page Design</li>
+                                                <li>All Final File Formats</li>
+                                                <li>Dedicated Account Manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Corporate Combo Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Corporate</span>
+                                            <div class="pricing">
+                                                <h5>£1999</h5>
+                                                <span>£3999</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Unlimited Logo Concepts</li>
+                                                <li>8 Dedicated Designers</li>
+                                                <li>Icon Design</li>
+                                                <li>2 Free Custom Stationary Designs</li>
+                                                <li>MS Word Letterhead</li>
+                                                <li>Invoice Design</li>
+                                                <li>Product Catalog Design</li>
+                                                <li>Unlimited Pages Website</li>
+                                                <li>Conceptual and Dynamic Website</li>
+                                                <li>Content Management System (CMS)</li>
+                                                <li>Easy Product Search</li>
+                                                <li>Product Reviews</li>
+                                                <li>Unlimited Products</li>
+                                                <li>Unlimited Categories</li>
+                                                <li>Promotional Product Showcase</li>
+                                                <li>New Product Showcase</li>
+                                                <li>Full Shopping Cart Integration</li>
+                                                <li>Payment Module Integration</li>
+                                                <li>Sales & Inventory Management</li>
+                                                <li>Custom Forms</li>
+                                                <li>Lead Capturing Forms (Optional)</li>
+                                                <li>Newsfeed Integration</li>
+                                                <li>Social Media Integration</li>
+                                                <li>Search Engine Submission</li>
+                                                <li>Team of Dedicated Designers, Developers and Brand Experts</li>
+                                                <li>20 Stock images</li>
+                                                <li>6 Unique Banner Designs</li>
+                                                <li>jQuery Slider</li>
+                                                <li>Free Google Friendly Sitemap</li>
+                                                <li>Complete W3C Certified HTML</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>YouTube Page Design</li>
+                                                <li>Google+ Page Design</li>
+                                                <li>Pinterest Page Design</li>
+                                                <li>All Final File Formats</li>
+                                                <li>Dedicated Account Manager</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Elite Combo Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Elite</span>
+                                            <div class="pricing">
+                                                <h5>£2999</h5>
+                                                <span>£5999</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Complete Custom Design Development</li>
+                                                <li>Client/User Dashboard Area</li>
+                                                <li>Custom Coding</li>
+                                                <li>Custom PHP Development</li>
+                                                <li>Content Management System (CMS)</li>
+                                                <li>Online Appointment/Scheduling/Online Ordering Integration (Optional)</li>
+                                                <li>Online Payment Integration (Optional)</li>
+                                                <li>Multi Lingual (Optional)</li>
+                                                <li>Custom Dynamic Forms (Optional)</li>
+                                                <li>Signup Area (For Newsletters, Offers etc.)</li>
+                                                <li>Search Bar</li>
+                                                <li>Live Feeds of Social Networks integration (Optional)</li>
+                                                <li>Mobile Responsive Web</li>
+                                                <li>Search Engine Submission</li>
+                                                <li>Module-wise Architecture</li>
+                                                <li>Extensive Admin Panel</li>
+                                                <li>Award Winning Team of Expert Designers and Developers</li>
+                                                <li>Complete Deployment</li>
+                                                <li>Facebook Page Design</li>
+                                                <li>Twitter Page Design</li>
+                                                <li>YouTube Page Design</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Standard Content</span>
-                                        <div class="pricing">
-                                            <h5>£ 199</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>10 Web Pages + Blog (2 posts)</li>
-                                            <li>SEO Optimized Copy</li>
-                                            <li>3 Revisions</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Premium Content</span>
-                                        <div class="pricing">
-                                            <h5>£ 399</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>20 Web Pages + Blog (5 posts)</li>
-                                            <li>In-depth Keyword Research</li>
-                                            <li>Editing + Proofreading</li>
-                                            <li>Unlimited Revisions</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="marketing" role="tabpanel" aria-labelledby="marketing-tab">
-                        <div class="row cust-gap">
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item is-featured">
-                                    <div class="package-header"><span>Starter Marketing</span>
-                                        <div class="pricing">
-                                            <h5>£ 249/mo</h5>
+                    <!-- ========== TAB 8: CONTENT WRITING (4 slides) ========== -->
+                    <div class="tab-pane fade" id="content-packages" role="tabpanel">
+                        <div class="pricing-swiper swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Article Writing -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Article</span>
+                                            <div class="pricing">
+                                                <h5>£55</h5>
+                                                <span>£220</span>
+                                            </div>
+                                            <p class="white">Add on: £30 for 24 – 48 Hours Rush Delivery</p>
                                         </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>300 Words per Page</li>
+                                                <li>Timely Delivery</li>
+                                                <li>Superior Standard Content</li>
+                                                <li>Professional Writers</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>2 Social Platforms</li>
-                                            <li>12 Posts / Month</li>
-                                            <li>Monthly Report</li>
-                                        </ul>
+                                </div>
+                                <!-- Creative Writing -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Creative</span>
+                                            <div class="pricing">
+                                                <h5>£55</h5>
+                                                <span>£220</span>
+                                            </div>
+                                            <p class="white">Add on: £30 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>250 Words per Page</li>
+                                                <li>Timely Delivery</li>
+                                                <li>Superior Standard Content</li>
+                                                <li>Professional Industry Specific Writers</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
+                                </div>
+                                <!-- Blog Writing -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Blog</span>
+                                            <div class="pricing">
+                                                <h5>£55</h5>
+                                                <span>£220</span>
+                                            </div>
+                                            <p class="white">Add on: £30 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>250 Words per Page</li>
+                                                <li>Timely Delivery</li>
+                                                <li>Superior Standard Content</li>
+                                                <li>Professional Writers</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
+                                </div>
+                                <!-- Infographics Package -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Infographics</span>
+                                            <div class="pricing">
+                                                <h5>£220</h5>
+                                                <span>£155</span>
+                                            </div>
+                                            <p class="white">Add on: £30 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>120 Words per Infographic</li>
+                                                <li>Timely Delivery</li>
+                                                <li>Superior Standard Content</li>
+                                                <li>Professional Writers</li>
+                                                <li>100% Satisfaction Guarantee</li>
+                                                <li>100% Money Back Guarantee*</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Growth Marketing</span>
-                                        <div class="pricing">
-                                            <h5>£ 499/mo</h5>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
+                        </div>
+                    </div>
+
+                    <!-- ========== TAB 9: SOCIAL MEDIA (2 slides) ========== -->
+                    <div class="tab-pane fade" id="social-packages" role="tabpanel">
+                        <div class="pricing-swiper swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Small Business -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Small Business</span>
+                                            <div class="pricing">
+                                                <h5>£355</h5>
+                                                <span>£1420</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
                                         </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>3 postings per week (per network) Facebook + Twitter + Instagram + Google+</li>
+                                                <li>Content Creation</li>
+                                                <li>Business Page Optimization</li>
+                                                <li>Social Media Strategy (Overview)</li>
+                                                <li>Facebook Likes Campaign</li>
+                                                <li>Monthly Progress report</li>
+                                                <li>Copy Writing</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>4 Social Platforms</li>
-                                            <li>20 Posts / Month</li>
-                                            <li>Paid Ads Management</li>
-                                            <li>Bi-Weekly Report</li>
-                                        </ul>
+                                </div>
+                                <!-- Medium Business -->
+                                <div class="swiper-slide">
+                                    <div class="package-item is-featured">
+                                        <div class="package-header">
+                                            <span>Medium Business</span>
+                                            <div class="pricing">
+                                                <h5>£555</h5>
+                                                <span>£2220</span>
+                                            </div>
+                                            <p class="white">Add on: £90 for 24 – 48 Hours Rush Delivery</p>
+                                        </div>
+                                        <div class="package-list">
+                                            <ul>
+                                                <li>Copywriting & Visual designs</li>
+                                                <li>Business Page Optimization</li>
+                                                <li>Ad Campaign Management</li>
+                                                <li>Spam monitoring</li>
+                                                <li>Monthly Progress report</li>
+                                                <li>5 postings per week Facebook + Twitter + Instagram + Google+</li>
+                                                <li>Reputation Management</li>
+                                                <li>Social Account Setup</li>
+                                                <li>Content Creation</li>
+                                                <li>Social Media Hearing</li>
+                                                <li>Query and comments reply</li>
+                                            </ul>
+                                        </div>
+                                        <div class="package-btn"><a href="contact.php" class="hover-btn">Get It Now</a></div>
                                     </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6 col-12">
-                                <div class="package-item">
-                                    <div class="package-header"><span>Full Service Marketing</span>
-                                        <div class="pricing">
-                                            <h5>£ 999/mo</h5>
-                                        </div>
-                                    </div>
-                                    <div class="package-list">
-                                        <ul>
-                                            <li>All Social Platforms</li>
-                                            <li>Daily Posting + Ads</li>
-                                            <li>Email Marketing</li>
-                                            <li>Dedicated Manager</li>
-                                        </ul>
-                                    </div>
-                                    <div class="package-btn"><a href="javascript:;" class="hover-btn">Get It Now</a></div>
-                                </div>
-                            </div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+
     </div>
 </section>
 
