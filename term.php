@@ -92,7 +92,7 @@
                                 <p>Claim your refund specifying your concern by contacting us via any of the following three modes:</p>
 
                                 <ul>
-                                    <li>Dialing our number <a href="tel:+447988584923">+44 7988584923</a>or speak with your respective Project Manager to initiate a refund.</li>
+                                    <li>Dialing our number <a href="tel:+447446379578">+44 7446379578</a>or speak with your respective Project Manager to initiate a refund.</li>
                                     <li>Sending an Email to your Project Manager to initiate a</li>
                                     <li>Once your refund request is received we will try to resolve your concern by virtue of our revision policy immediately or else will email you a refund request approval from our refund department. After the refund, your rights to the said product would be obtained by Vintage Design Lab and you would not be able to use any version of the Let us also specify that:</li>
                                     <li>Since the rights of that product would now be transferred to Vintage Design Lab, you agree that you will have no right (direct or indirect) to use any response or other content, work product or media, nor will you have any ownership interest in or to the same.</li>
@@ -186,14 +186,14 @@
                                 <p>For further information or inquiries regarding these Terms and Conditions, please contact us at:</p>
 
                                 <p>
-                                    <span class="has-icon has-icon-telephone"><a href="tel:+447988584923">+44 7988584923</a></span>
+                                    <span class="has-icon has-icon-telephone"><a href="tel:+447446379578">+44 7446379578</a></span>
                                 </p>
 
                                 <p><span class="has-icon has-icon-email"><a href="mailto:info@vintagedesignlab.co.uk"><span>info@vintagedesignlab.co.uk</span></a></span></p>
                                 <p>
                                     Vintage Design Lab, Registered in United Kingdom
                                     <br>Registered
-                                    Office: 42 Baker Street, London, UK
+                                    Office: 50 Princes Street, Ipswich, England, IP1 1RJ
                                 </p>
                             </div>
                         </li>

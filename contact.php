@@ -66,7 +66,7 @@ $faqs = [
                             </div>
                             <div class="text">
                                 <span class="wb-label">Call us</span>
-                                <div class="wb-value"><a href="tel:+447988584923">+44 7988584923</a></div>
+                                <div class="wb-value"><a href="tel:+447446379578">+44 7446379578</a></div>
                             </div>
                         </div>
                     </li>
@@ -93,7 +93,7 @@ $faqs = [
                             </div>
                             <div class="text">
                                 <span class="wb-label">Studio</span>
-                                <div class="wb-value">42 Baker Street, London, UK</div>
+                                <div class="wb-value">50 Princes Street, Ipswich, England, IP1 1RJ</div>
                             </div>
                         </div>
                     </li>

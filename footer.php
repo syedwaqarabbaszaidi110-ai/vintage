@@ -80,7 +80,7 @@
                             </div>
                             <div>
                                 <h4>Phone</h4>
-                                <a href="tel:+447988584923">+44 7988584923</a>
+                                <a href="tel:+447446379578">+44 7446379578</a>
                             </div>
                         </li>
 
@@ -100,7 +100,7 @@
                             </div>
                             <div>
                                 <h4>Address</h4>
-                                <p>42 Baker Street, London, UK</p>
+                                <p>50 Princes Street, Ipswich, England, IP1 1RJ</p>
                             </div>
                         </li>
                     </ul>
