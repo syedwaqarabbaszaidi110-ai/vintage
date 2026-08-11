@@ -49,13 +49,14 @@
             <div class="col-lg-12">
                 <ul>
                     <li><a href="services.php">Services</a></li>
-                    <li><a href="pricing.php">Pricing</a></li>
-                    <li><a href="testimonial.php">Testimonials</a></li>
+                    <li><a href="our-work.php">Our Work</a></li>
+                    <li><a href="packages.php">Pricing</a></li>
                     <li><a href="about-us.php">About Us</a></li>
+                    <li><a href="testimonial.php">Testimonials</a></li>
                     <li><a href="contact.php">Contact Us</a></li>
                 </ul>
                 <div class="header-btn">
-                    <a href="telto:+447476971400" class="hover-btn">+44 7476971400</a>
+                    <a href="telto:+44 7446379578" class="hover-btn">+44 7446379578</a>
                 </div>
             </div>
         </div>
@@ -78,16 +79,17 @@
                         <div class="header_menu">
                             <ul>
                                 <li><a href="services.php">Services</a></li>
-                                <li><a href="pricing.php">Pricing</a></li>
-                                <li><a href="testimonial.php">Testimonials</a></li>
+                                <li><a href="our-work.php">Our Work</a></li>
+                                <li><a href="packages.php">Pricing</a></li>
                                 <li><a href="about-us.php">About Us</a></li>
+                                <li><a href="testimonial.php">Testimonials</a></li>
                                 <li><a href="contact.php">Contact Us</a></li>
                             </ul>
                         </div>
                     </div>
                     <div class="col-lg-2 col-md-1 col-1">
                         <div class="header-btn d-none d-lg-block text-right">
-                            <a href="telto:+447476971400" class="hover-btn">+44 7476971400</a>
+                            <a href="telto:+44 7446379578" class="hover-btn">+44 7446379578</a>
                         </div>
                         <button class="menu-toggle" aria-label="Toggle menu">
                             <span></span>

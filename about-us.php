@@ -38,7 +38,7 @@
                     <div class="img">
                         <img src="assets/images/landing/Discover.webp" alt="">
                     </div>
-                    <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p>Vintage Design Lab Design lab is a global creative studio crafting thoughtful digital experiences , bold brands, and stunning visuals that inspire and make impact</p>
                 </div>
             </div>
             <div class="col-lg-8 col-md-8 col-12">
@@ -48,7 +48,7 @@
                             <h2 class="web-title">Discover</h2>
                             <span class="web-title col-main">who we are</span>
                         </div>
-                        <p>We bring standout immersiveexperiences to everyone,everywhere.</p>
+                        <p>We bring standout missing space to everyone,everywhere.</p>
                         <div class="icon fotter-btn">
                             <a href="javascript:;" class="hover-btn-2" style="border-color: var(--c3);">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">

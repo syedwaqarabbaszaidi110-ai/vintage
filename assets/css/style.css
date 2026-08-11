@@ -1522,6 +1522,7 @@ video.custom-video {
     transform 0.8s cubic-bezier(0.16, 1, 0.3, 1),
     filter 0.6s ease;
   filter: grayscale(45%) brightness(0.75);
+  object-position: top;
 }
 
 .aw-card:hover img {
@@ -2127,4 +2128,25 @@ button.hover-btn:hover {
   list-style: auto;
   margin-left: 40px;
   padding-bottom: 12px;
+}
+
+.social-links2 ul li a img {
+  width: 90px;
+  height: 40px;
+}
+
+.social-links2 ul {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+.pricing> span {
+  text-decoration: line-through;
+}
+.pricing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
 }

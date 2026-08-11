@@ -15,7 +15,7 @@
             </div>
             <div class="col-lg-4 d-none d-lg-block">
                 <div class="foot-top-con ">
-                    <p style="color: var(--c5);">Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p style="color: var(--c5);">Vintage Design Lab is a global creative studio crafting thoughtful digital experiences, bold brands, and stunning visuals that inspire and make an impact.</p>
                 </div>
             </div>
         </div>
@@ -25,14 +25,13 @@
                     <a href="./">
                         <img src="assets/images/logo/logo.webp" alt="">
                     </a>
-                    <p style="color: var(--c5);">Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p style="color: var(--c5);">Vintage Design Lab is a global creative studio crafting thoughtful digital experiences, bold brands, and stunning visuals that inspire and make an impact.</p>
                 </div>
-                <div class="social-links">
+                <div class="social-links2">
                     <ul>
-                        <li><a href="./"><img src="assets/images/icon/facebook.svg" alt=""></a></li>
-                        <li><a href="./"><img src="assets/images/icon/twiter.svg" alt=""></a></li>
-                        <li><a href="./"><img src="assets/images/icon/insta.svg" alt=""></a></li>
-                        <li><a href="./"><img src="assets/images/icon/youtube.svg" alt=""></a></li>
+                        <li><a href="javascript:;"><img src="assets/images/logo/trust.png" alt=""></a></li>
+                        <li><a href="javascript:;"><img src="assets/images/logo/bark.png" alt=""></a></li>
+                        <li><a href="javascript:;"><img src="assets/images/logo/google.png" style="background: #fff;" alt=""></a></li>
                     </ul>
                 </div>
             </div>
@@ -46,7 +45,7 @@
                         <li><a href="our-work.php">Our Work</a></li>
                         <li><a href="services.php">Services</a></li>
                         <li><a href="testimonial.php">Testimonial</a></li>
-                        <li><a href="pricing.php">Pricing</a></li>
+                        <li><a href="packages.php">Pricing</a></li>
                         <li><a href="faqs.php">FAQs</a></li>
                         <li><a href="contact.php">Contact</a></li>
                     </ul>
@@ -80,7 +79,7 @@
                             </div>
                             <div>
                                 <h4>Phone</h4>
-                                <a href="tel:+447446379578">+44 7446379578</a>
+                                <a href="tel:+44 7446379578">+44 7446379578</a>
                             </div>
                         </li>
 

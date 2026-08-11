@@ -37,7 +37,7 @@
         <div class="row justify-content-between align-items-end">
             <div class="col-lg-4 col-12">
                 <div class="banner-bottom">
-                    <p class="web-color">Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p class="web-color">Vintage Design Lab is a global creative studio crafting thoughtful digital experiences, bold brands, and stunning visuals that inspire and make an impact.</p>
                     <div class="banner-btn">
                         <a href="contact.php" class="hover-btn-2">
                             Let’s create
@@ -78,7 +78,7 @@
                     <div class="img">
                         <img src="assets/images/landing/Discover.webp" alt="">
                     </div>
-                    <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p>Vintage Design Lab is a global creative studio crafting thoughtful digital experiences, bold brands, and stunning visuals that inspire and make an impact.</p>
                 </div>
             </div>
             <div class="col-lg-8 col-md-8 col-12">
@@ -88,7 +88,7 @@
                             <h2 class="web-title">Discover</h2>
                             <span class="web-title col-main">who we are</span>
                         </div>
-                        <p>We bring standout immersiveexperiences to everyone,everywhere.</p>
+                        <p>We bring standout missing space to everyone,everywhere.</p>
                         <div class="icon fotter-btn">
                             <a href="about-us.php" class="hover-btn-2" style="border-color: var(--c3);">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
@@ -145,7 +145,7 @@
             <div class="col-lg-12">
                 <div class="pricing-head text-center">
                     <h2 class="web-title  justify-content-center">Our Affordable Pricing</h2>
-                    <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p>Vintage Design Lab is a global creative studio crafting thoughtful digital experiences, bold brands, and stunning visuals that inspire and make an impact.</p>
                 </div>
             </div>
         </div>
@@ -2230,8 +2230,8 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="pricing-head text-center">
-                    <h2 class="web-title">Our Work</h2>
-                    <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <h2 class="web-title justify-content-center">Our Work</h2>
+                    <p>Vintage Design Lab is a global creative studio crafting thoughtful digital experiences, bold brands, and stunning visuals that inspire and make an impact.</p>
                 </div>
             </div>
         </div>
@@ -2244,168 +2244,72 @@
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work1.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work2.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work3.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work4.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work5.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work6.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work7.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work3.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work4.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work5.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work6.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
                         <div class="swiper-slide">
                             <div class="item">
-                                <div class="top">
-                                    <img class="hover_img 01" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 02" src="assets/images/landing/work1.webp">
-                                </div>
                                 <img src="assets/images/landing/work7.webp">
-                                <div class="bottom">
-                                    <img class="hover_img 03" src="assets/images/landing/work1.webp">
-                                    <img class="hover_img 04" src="assets/images/landing/work1.webp">
-                                </div>
                             </div>
                         </div>
 
@@ -2479,7 +2383,7 @@
                 </div>
             </div>
             <div class="col-lg-3 col-md-5 col-12">
-                <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                <p>Vintage Design Lab is a global creative studio crafting thoughtful digital experiences, bold brands, and stunning visuals that inspire and make an impact.</p>
             </div>
         </div>
     </div>
@@ -2488,116 +2392,132 @@
             <div class="col-lg-12 col-12">
                 <div class="swiper testslider">
                     <div class="swiper-wrapper spacing-80">
+
+                        <!-- Testimonial 1 -->
                         <div class="swiper-slide">
                             <div class="testi-box">
                                 <div class="content">
                                     <div class="icon">
-
                                         <svg xmlns="http://www.w3.org/2000/svg" width="137" height="103" viewBox="0 0 137 103" fill="none">
                                             <path d="M55.9702 13.6039C51.3061 20.0819 47.2897 26.8191 43.9211 33.8154C40.5525 40.8116 38.6091 47.5488 38.0909 54.0268L59.8571 58.3023V103.001H0V71.1288C0 53.5086 4.14594 38.9978 12.4378 27.5964C20.7297 15.936 32.7789 6.73715 48.5853 0L55.9702 13.6039ZM132.929 13.6039C128.265 20.0819 124.249 26.8191 120.88 33.8154C117.512 40.8116 115.568 47.5488 115.05 54.0268L136.816 58.3023V103.001H76.9591V71.1288C76.9591 53.5086 81.105 38.9978 89.3969 27.5964C97.6888 15.936 109.738 6.73715 125.544 0L132.929 13.6039Z" fill="#242424" />
                                         </svg>
                                     </div>
-                                    <span class="web-title">"We were impressed by their creativity, professionalism, and attention to detail. The final website exceeded our expectations."</span>
+                                    <span class="web-title">
+                                        "Vintage Design Lab transformed our outdated website into a modern, high-performing platform. Their creativity, communication, and attention to detail exceeded our expectations."
+                                    </span>
                                 </div>
                                 <div class="profile">
                                     <div class="img">
-                                        <img class="hover_img 03" src="assets/images/landing/Ellipse 8.webp">
+                                        <img class="hover_img 03" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop&crop=faces" alt="John Smith">
                                     </div>
                                     <div class="name">
                                         <h4 class="web-title">John Smith</h4>
-                                        <span class="desinatipn">CEO </span>
+                                        <span class="desinatipn">CEO, BrightTech</span>
                                     </div>
                                 </div>
                             </div>
                         </div>
+
+                        <!-- Testimonial 2 -->
                         <div class="swiper-slide">
                             <div class="testi-box">
                                 <div class="content">
                                     <div class="icon">
-
                                         <svg xmlns="http://www.w3.org/2000/svg" width="137" height="103" viewBox="0 0 137 103" fill="none">
                                             <path d="M55.9702 13.6039C51.3061 20.0819 47.2897 26.8191 43.9211 33.8154C40.5525 40.8116 38.6091 47.5488 38.0909 54.0268L59.8571 58.3023V103.001H0V71.1288C0 53.5086 4.14594 38.9978 12.4378 27.5964C20.7297 15.936 32.7789 6.73715 48.5853 0L55.9702 13.6039ZM132.929 13.6039C128.265 20.0819 124.249 26.8191 120.88 33.8154C117.512 40.8116 115.568 47.5488 115.05 54.0268L136.816 58.3023V103.001H76.9591V71.1288C76.9591 53.5086 81.105 38.9978 89.3969 27.5964C97.6888 15.936 109.738 6.73715 125.544 0L132.929 13.6039Z" fill="#242424" />
                                         </svg>
                                     </div>
-                                    <span class="web-title">"We were impressed by their creativity, professionalism, and attention to detail. The final website exceeded our expectations."</span>
+                                    <span class="web-title">
+                                        "The team delivered an exceptional brand identity and website that perfectly represents our business. Their professionalism and dedication made the entire experience seamless."
+                                    </span>
                                 </div>
                                 <div class="profile">
                                     <div class="img">
-                                        <img class="hover_img 03" src="assets/images/landing/Ellipse 8.webp">
+                                        <img class="hover_img 03" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&crop=faces" alt="Sarah Johnson">
                                     </div>
                                     <div class="name">
-                                        <h4 class="web-title">John Smith</h4>
-                                        <span class="desinatipn">CEO</span>
+                                        <h4 class="web-title">Sarah Johnson</h4>
+                                        <span class="desinatipn">Marketing Director</span>
                                     </div>
                                 </div>
                             </div>
                         </div>
+
+                        <!-- Testimonial 3 -->
                         <div class="swiper-slide">
                             <div class="testi-box">
                                 <div class="content">
                                     <div class="icon">
-
                                         <svg xmlns="http://www.w3.org/2000/svg" width="137" height="103" viewBox="0 0 137 103" fill="none">
                                             <path d="M55.9702 13.6039C51.3061 20.0819 47.2897 26.8191 43.9211 33.8154C40.5525 40.8116 38.6091 47.5488 38.0909 54.0268L59.8571 58.3023V103.001H0V71.1288C0 53.5086 4.14594 38.9978 12.4378 27.5964C20.7297 15.936 32.7789 6.73715 48.5853 0L55.9702 13.6039ZM132.929 13.6039C128.265 20.0819 124.249 26.8191 120.88 33.8154C117.512 40.8116 115.568 47.5488 115.05 54.0268L136.816 58.3023V103.001H76.9591V71.1288C76.9591 53.5086 81.105 38.9978 89.3969 27.5964C97.6888 15.936 109.738 6.73715 125.544 0L132.929 13.6039Z" fill="#242424" />
                                         </svg>
                                     </div>
-                                    <span class="web-title">"We were impressed by their creativity, professionalism, and attention to detail. The final website exceeded our expectations."</span>
+                                    <span class="web-title">
+                                        "From the initial consultation to the final launch, every step was handled with care and precision. The final product perfectly reflects our vision and brand."
+                                    </span>
                                 </div>
                                 <div class="profile">
                                     <div class="img">
-                                        <img class="hover_img 03" src="assets/images/landing/Ellipse 8.webp">
+                                        <img class="hover_img 03" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&h=200&fit=crop&crop=faces" alt="Michael Brown">
                                     </div>
                                     <div class="name">
-                                        <h4 class="web-title">John Smith</h4>
-                                        <span class="desinatipn">CEO </span>
+                                        <h4 class="web-title">Michael Brown</h4>
+                                        <span class="desinatipn">Founder, NextWave</span>
                                     </div>
                                 </div>
                             </div>
                         </div>
+
+                        <!-- Testimonial 4 -->
                         <div class="swiper-slide">
                             <div class="testi-box">
                                 <div class="content">
                                     <div class="icon">
-
                                         <svg xmlns="http://www.w3.org/2000/svg" width="137" height="103" viewBox="0 0 137 103" fill="none">
                                             <path d="M55.9702 13.6039C51.3061 20.0819 47.2897 26.8191 43.9211 33.8154C40.5525 40.8116 38.6091 47.5488 38.0909 54.0268L59.8571 58.3023V103.001H0V71.1288C0 53.5086 4.14594 38.9978 12.4378 27.5964C20.7297 15.936 32.7789 6.73715 48.5853 0L55.9702 13.6039ZM132.929 13.6039C128.265 20.0819 124.249 26.8191 120.88 33.8154C117.512 40.8116 115.568 47.5488 115.05 54.0268L136.816 58.3023V103.001H76.9591V71.1288C76.9591 53.5086 81.105 38.9978 89.3969 27.5964C97.6888 15.936 109.738 6.73715 125.544 0L132.929 13.6039Z" fill="#242424" />
                                         </svg>
                                     </div>
-                                    <span class="web-title">"We were impressed by their creativity, professionalism, and attention to detail. The final website exceeded our expectations."</span>
+                                    <span class="web-title">
+                                        "Our new website has helped us attract more customers and strengthen our online presence. We highly recommend Vintage Design Lab for anyone seeking quality design."
+                                    </span>
                                 </div>
                                 <div class="profile">
                                     <div class="img">
-                                        <img class="hover_img 03" src="assets/images/landing/Ellipse 8.webp">
+                                        <img class="hover_img 03" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&crop=faces" alt="Emily Davis">
                                     </div>
                                     <div class="name">
-                                        <h4 class="web-title">John Smith</h4>
-                                        <span class="desinatipn">CEO </span>
+                                        <h4 class="web-title">Emily Davis</h4>
+                                        <span class="desinatipn">Business Owner</span>
                                     </div>
                                 </div>
                             </div>
                         </div>
+
+                        <!-- Testimonial 5 -->
                         <div class="swiper-slide">
                             <div class="testi-box">
                                 <div class="content">
                                     <div class="icon">
-
                                         <svg xmlns="http://www.w3.org/2000/svg" width="137" height="103" viewBox="0 0 137 103" fill="none">
                                             <path d="M55.9702 13.6039C51.3061 20.0819 47.2897 26.8191 43.9211 33.8154C40.5525 40.8116 38.6091 47.5488 38.0909 54.0268L59.8571 58.3023V103.001H0V71.1288C0 53.5086 4.14594 38.9978 12.4378 27.5964C20.7297 15.936 32.7789 6.73715 48.5853 0L55.9702 13.6039ZM132.929 13.6039C128.265 20.0819 124.249 26.8191 120.88 33.8154C117.512 40.8116 115.568 47.5488 115.05 54.0268L136.816 58.3023V103.001H76.9591V71.1288C76.9591 53.5086 81.105 38.9978 89.3969 27.5964C97.6888 15.936 109.738 6.73715 125.544 0L132.929 13.6039Z" fill="#242424" />
                                         </svg>
                                     </div>
-                                    <span class="web-title">"We were impressed by their creativity, professionalism, and attention to detail. The final website exceeded our expectations."</span>
+                                    <span class="web-title">
+                                        "Working with Vintage Design Lab was one of the best decisions we made. Their innovative ideas, fast delivery, and attention to detail resulted in an outstanding digital experience."
+                                    </span>
                                 </div>
                                 <div class="profile">
                                     <div class="img">
-                                        <img class="hover_img 03" src="assets/images/landing/Ellipse 8.webp">
+                                        <img class="hover_img 03" src="https://images.unsplash.com/photo-1504593811423-6dd665756598?w=200&h=200&fit=crop&crop=faces" alt="David Wilson">
                                     </div>
                                     <div class="name">
-                                        <h4 class="web-title">John Smith</h4>
-                                        <span class="desinatipn">CEO </span>
+                                        <h4 class="web-title">David Wilson</h4>
+                                        <span class="desinatipn">Creative Manager</span>
                                     </div>
                                 </div>
                             </div>
                         </div>
+
                     </div>
                 </div>
                 <div class="pack-btn-main text-center">

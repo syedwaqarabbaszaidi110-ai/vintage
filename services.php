@@ -189,7 +189,7 @@ $faqs = [
             <div class="col-lg-12">
                 <div class="pricing-head text-center">
                     <h2 class="web-title">Our Affordable Pricing</h2>
-                    <p>Vintage Design Lab Design lab is a global creative studio creafting thoughtful digital expereinces , bold brands, and stunning visuals that inspire and make impact</p>
+                    <p>Vintage Design Lab Design lab is a global creative studio crafting thoughtful digital experiences , bold brands, and stunning visuals that inspire and make impact</p>
                 </div>
             </div>
         </div>

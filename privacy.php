@@ -133,7 +133,7 @@
                             <div class="terms-body">
                                 <h3>Contact Information</h3>
                                 <p>For any questions, concerns, or inquiries related to this Privacy Policy, please contact us at:</p>
-                                <p><span class="has-icon has-icon-telephone"><a href="tel:+447446379578">+44 7446379578</a></span></p>
+                                <p><span class="has-icon has-icon-telephone"><a href="tel:+44 7446379578">+44 7446379578</a></span></p>
                                 <p><span class="has-icon has-icon-email"><a href="mailto:info@vintagedesignlab.co.uk"><span>info@vintagedesignlab.co.uk</span></a></span></p>
                             </div>
                         </li>

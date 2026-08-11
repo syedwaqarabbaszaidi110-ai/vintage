@@ -66,7 +66,7 @@ $faqs = [
                             </div>
                             <div class="text">
                                 <span class="wb-label">Call us</span>
-                                <div class="wb-value"><a href="tel:+447446379578">+44 7446379578</a></div>
+                                <div class="wb-value"><a href="tel:+44 7446379578">+44 7446379578</a></div>
                             </div>
                         </div>
                     </li>
